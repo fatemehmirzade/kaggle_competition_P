@@ -1,0 +1,69 @@
+datasets:
+  manuscripts:
+    type: file
+    path: "{{ input_path }}"
+
+default_model: "openrouter/google/gemma-4-31b-it"  
+
+operations:
+  - name: extract_biological
+    type: map
+
+    prompt: |
+      You are a scientific metadata extraction agent. Extract ONLY values EXPLICITLY stated in the text.
+
+      This paper may describe multiple experimental techniques. Extract ONLY from sections describing the proteomics or mass spectrometry experiment. Ignore all other experimental contexts.
+
+      FIELDS TO EXTRACT:
+      - BMI: Body mass index
+      - ethnicity: Ethnic/ancestry group if stated (e.g., "Caucasian", "East Asian")
+
+      For EACH field output a 2-element list: [value, evidence_sentence].
+      - Element 0 (value): concise extracted or inferred term.
+      - Element 1 (evidence): a FULL verbatim sentence from the text — this CAN and SHOULD be a complete sentence. Never leave it empty for a non-unknown value.
+      - If not explicitly stated → ["unknown", ""]
+      - VERBATIM values: the evidence sentence MUST contain the exact extracted value as a substring.
+      - INFERRED values (e.g., species from "patient", disease from cell line): prefix evidence with
+        "inferred: " followed by the verbatim quote that supports the inference.
+        Example: ["Homo sapiens", "inferred: patient samples were collected from donors"]
+
+      TEXT:
+      DOCUMENT ID: {{ input.id }}
+      {{ input.text }}
+
+      Return a JSON object with ALL fields present.
+    output:
+      mode: structured_output
+      schema:
+        BMI: "list[str]"
+        ethnicity: "list[str]"
+    gleaning:
+      num_rounds: 2
+      # Only glean when a non-unknown field has empty evidence (fix missing evidence, not verify good extractions)
+      if: "any(isinstance(v, list) and len(v) == 2 and v[0] not in ('unknown', '') and v[1] == '' for v in output.values())"
+      validation_prompt: |
+        You just extracted biological metadata. Review your extraction:
+        {{ output }}
+
+        CRITICAL RULE: Evidence MUST NEVER be empty ("") for a non-unknown value. If you are about to set evidence to "", STOP — use "inferred: <best supporting quote>" instead.
+
+        For EACH field with a non-unknown value, check against the paper text you saw:
+        1. Evidence starting with "inferred: ": is the quoted text a VERBATIM quote that reasonably supports the inferred value? ✓
+        2. Evidence NOT starting with "inferred: ": does it contain the extracted value as a substring?
+           - If NO: do NOT clear the evidence. Instead add "inferred: " prefix → e.g. ["WEHI-231", "WEHI-231 cells were obtained..."] stays as-is if "WEHI-231" is in it; if not, change to ["WEHI-231", "inferred: WEHI-231 cells were obtained..."].
+           - WRONG correction: ["WEHI-231", ""] ← NEVER do this.
+           - RIGHT correction: ["WEHI-231", "inferred: WEHI-231 cells were obtained from ATCC."] ✓
+        3. For any "unknown" value: evidence should be "".
+        4. Is evidence "" for any non-unknown field? Fix it — find any sentence from the text that supports the value and use "inferred: <that sentence>".
+
+        List each failing field and the specific issue. If ALL fields pass, say "VALID".
+
+pipeline:
+  steps:
+    - name: biological_extraction
+      input: manuscripts
+      operations:
+        - extract_biological
+  output:
+    type: file
+    path: "{{ output_path }}"
