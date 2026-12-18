@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "frontal lobe",
+    "3028 (CL) or 2907 (MES) GSCs of shCONT, shMEOX2, or shSRGN cells (5\u2009\u00d7\u2009104) were then intracranially injected into the right frontal lobe at a depth of 3\u2009mm."
+  ],
+  "cell_line": [
+    "3028",
+    "3028 (CL) or 2907 (MES) GSCs of shCONT, shMEOX2, or shSRGN cells (5\u2009\u00d7\u2009104) were then intracranially injected into the right frontal lobe at a depth of 3\u2009mm."
+  ],
+  "cell_type": [
+    "glioblastoma stem cells",
+    "Glioblastoma (GBM) is the most lethal primary brain tumor with intra-tumoral hierarchy of glioblastoma stem cells (GSCs)."
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "glioblastoma",
+    "Glioblastoma (GBM) is the most lethal primary brain tumor with intra-tumoral hierarchy of glioblastoma stem cells (GSCs)."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "3028 (CL) or 2907 (MES) GSCs of shCONT, shMEOX2, or shSRGN cells (5\u2009\u00d7\u2009104) were then intracranially injected into the right frontal lobe at a depth of 3\u2009mm."
+  ],
+  "sample_source": [
+    "cell culture",
+    "GSCs were cultured as neurospheres in the neurobasal medium (Invitrogen) supplemented with 2% B27 supplement (Life Technologies), 1% L-glutamine, 1% sodium pyruvate, 20\u2009ng/mL bFGF, and EGF (R&D Systems)."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: Patient-derived xenografts were propagated as a renewable source of GSCs, to minimize in vitro artifacts from cell culture."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "brain",
+    "Glioblastoma (GBM) is the most lethal primary brain tumor with intra-tumoral hierarchy of glioblastoma stem cells (GSCs)."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "HEK 293 T",
+    "HEK 293 T cells stably expressing the aggregation prone repeat domain of Tau with the disease associated P301S mutation, fused at the C-terminus to either CFP or YFP, were obtained from ATCC."
+  ],
+  "cell_type": [
+    "neuron",
+    "the neuropathologic analyses of these two genetic variants have consistently shown the presence of numerous neurofibrillary tangles (NFTs) made of filamentous Tau aggregates in neurons."
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "Prion-Protein cerebral amyloid angiopathy (PrP-CAA) and Gerstmann\u2013Str\u00e4ussler\u2013Scheinker (GSS) disease",
+    "Here, we analyze Tau filaments isolated from the brain of individuals affected by Prion-Protein cerebral amyloid angiopathy (PrP-CAA) with a nonsense mutation in the PRNP gene that leads to early termination of translation of PrP (Q160Ter or Q160X), and Gerstmann\u2013Str\u00e4ussler\u2013Scheinker (GSS) disease, with a missense mutation in the PRNP gene that leads to an amino acid substitution at residue 198 (F198S) of PrP."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "tissue",
+    "Sarkosyl-insoluble Tau was extracted from gray matter of fresh-frozen frontal cortex as previously described."
+  ],
+  "sample_source": [
+    "brain",
+    "Here, we analyze Tau filaments isolated from the brain of individuals affected by Prion-Protein cerebral amyloid angiopathy (PrP-CAA) with a nonsense mutation in the PRNP gene that leads to early termination of translation of PrP (Q160Ter or Q160X), and Gerstmann\u2013Str\u00e4ussler\u2013Scheinker (GSS) disease, with a missense mutation in the PRNP gene that leads to an amino acid substitution at residue 198 (F198S) of PrP."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: Target enrichment made use of the SureSelectTX human all-exon library (V6, 58 megabase pairs; Agilent) and high-throughput sequencing was carried out using a HiSeq 4,000 (sx75 base-pair paired-end configuration; Illumina)."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "brain",
+    "Here, we analyze Tau filaments isolated from the brain of individuals affected by Prion-Protein cerebral amyloid angiopathy (PrP-CAA) with a nonsense mutation in the PRNP gene that leads to early termination of translation of PrP (Q160Ter or Q160X), and Gerstmann\u2013Str\u00e4ussler\u2013Scheinker (GSS) disease, with a missense mutation in the PRNP gene that leads to an amino acid substitution at residue 198 (F198S) of PrP."
+  ]
+}

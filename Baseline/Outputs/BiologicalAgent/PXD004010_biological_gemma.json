@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "ANBL6",
+    "The second dataset was obtained from a multiple myeloma cell line (ANBL6), including tandem mass tag (TMT, Thermo Fisher Scientific) labeled raw data (6.2 million MS/MS scans) and RNA-seq data (242 million reads)."
+  ],
+  "cell_type": [
+    "myeloid cell",
+    "inferred: The second dataset was obtained from a multiple myeloma cell line (ANBL6), including tandem mass tag (TMT, Thermo Fisher Scientific) labeled raw data (6.2 million MS/MS scans) and RNA-seq data (242 million reads)."
+  ],
+  "developmental_stage": [
+    "adult",
+    "inferred: The first dataset was collected from human Alzheimer\u2019s disease postmortem brain, including label-free high resolution MS raw data (1.7 million MS/MS scans) and RNA-seq data (50 million reads; Table S1 in Supporting Information)."
+  ],
+  "disease_state": [
+    "Alzheimer\u2019s disease",
+    "Then the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain, uncovering 496 new peptides of amino acid substitutions, alternative splicing, frame shift, and \u201cnon-coding gene\u201d translation."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "tissue",
+    "inferred: The first dataset was collected from human Alzheimer\u2019s disease postmortem brain, including label-free high resolution MS raw data (1.7 million MS/MS scans) and RNA-seq data (50 million reads; Table S1 in Supporting Information)."
+  ],
+  "sample_source": [
+    "postmortem brain",
+    "The first dataset was collected from human Alzheimer\u2019s disease postmortem brain, including label-free high resolution MS raw data (1.7 million MS/MS scans) and RNA-seq data (50 million reads; Table S1 in Supporting Information)."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: The first dataset was collected from human Alzheimer\u2019s disease postmortem brain, including label-free high resolution MS raw data (1.7 million MS/MS scans) and RNA-seq data (50 million reads; Table S1 in Supporting Information)."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "brain",
+    "Then the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain, uncovering 496 new peptides of amino acid substitutions, alternative splicing, frame shift, and \u201cnon-coding gene\u201d translation."
+  ]
+}

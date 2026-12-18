@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "HEK293T",
+    "HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "cell_type": [
+    "epithelial cell",
+    "inferred: HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "normal",
+    "inferred: HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "sample_source": [
+    "cell culture",
+    "HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "kidney",
+    "inferred: HEK293T cells were grown using Dulbeccos\u2019 Modified Eagle\u2019s Medium (high glucose) supplemented with 10% fetal bovine serum, 1% penicillin/streptomycin, and 1% glutamine."
+  ]
+}

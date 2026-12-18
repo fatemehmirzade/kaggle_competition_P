@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "MelJuSo",
+    "The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "cell_type": [
+    "melanoma cell",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "melanoma",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "skin",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ]
+}

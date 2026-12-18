@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "tissue",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "sample_source": [
+    "mouse brain",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Mus musculus",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "brain",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ]
+}

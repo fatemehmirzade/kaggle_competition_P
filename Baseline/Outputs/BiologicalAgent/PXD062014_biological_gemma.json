@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "Expi293F",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "cell_type": [
+    "epithelial cell",
+    "inferred: The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "normal",
+    "inferred: Purified HSL (final concentration: 17.5\u2009\u03bcM) was phosphorylated by PKA (final concentration: 5.7\u2009\u03bcM) in 1\u2009mL of a phosphorylation buffer"
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "sample_source": [
+    "cell culture",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "kidney",
+    "inferred: The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ]
+}

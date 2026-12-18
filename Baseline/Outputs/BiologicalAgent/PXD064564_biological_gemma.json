@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "HeLa, A549, H460, H9, K562",
+    "Using a tailored library, we identify up to 7,400 protein groups from as little as 250\u2009pg of HeLa cell peptides at a throughput of 50 samples per day."
+  ],
+  "cell_type": [
+    "epithelial cell, T cell, myeloid cell, pluripotent stem cell, trophectoderm-like cell",
+    "inferred: our workflow enables us to distinguish between in vitro analogs of two human blastocyst lineages: naive human pluripotent stem cells (epiblast) and trophectoderm-like cells."
+  ],
+  "developmental_stage": [
+    "adult",
+    "inferred: HeLa, A549, H460 and K562 are adult-derived cell lines"
+  ],
+  "disease_state": [
+    "cervical adenocarcinoma, lung adenocarcinoma, chronic myeloid leukemia",
+    "inferred: HeLa, A549 and K562 cells were used"
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "Using a tailored library, we identify up to 7,400 protein groups from as little as 250\u2009pg of HeLa cell peptides at a throughput of 50 samples per day."
+  ],
+  "sample_source": [
+    "cell culture",
+    "Cells were cultured at 37\u2009\u00b0C in a humidified atmosphere at 5% CO2."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens, Saccharomyces cerevisiae",
+    "HeLa (Thermo Scientific, Pierce HeLa Protein Digest Standard, 88328) and yeast (Promega, MS Compatible Yeast Protein Extract, Digest, Saccharomyces cerevisiae, 100\u2009\u00b5g, V7461) were combined in 0.1% TFA"
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "cervix, lung, kidney, blood",
+    "inferred: HeLa, A549, H460, and K562 cells were used"
+  ]
+}

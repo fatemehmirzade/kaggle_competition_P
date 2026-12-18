@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "normal",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "tissue",
+    "The relative amount of HsdR protein was determined in cell lysates via mass-spectrometry."
+  ],
+  "sample_source": [
+    "cell culture",
+    "The overnight culture was diluted 100-fold in 10m ml of LB media and incubated with antibiotics at 37\u00b0C with constant shaking until the OD600 \u223c0.6."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Escherichia coli",
+    "The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "strain": [
+    "AB1157",
+    "The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "tissue": [
+    "unknown",
+    ""
+  ]
+}

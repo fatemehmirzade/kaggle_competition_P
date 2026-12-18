@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "8 weeks old",
+    "Eighteen male adult Sprague-Dawley rats (8 weeks old, 250\u2009\u00b1\u200920\u00a0g) were randomly divided into three groups: normal control (NC), osteoarthritis (OA), and LIPUS (n\u2009=\u20096)."
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "adult",
+    "Eighteen male adult Sprague-Dawley rats were purchased from the Southern Medical University Experimental Animal Management Center (Guangzhou, China)."
+  ],
+  "disease_state": [
+    "osteoarthritis",
+    "The resulting data included differentially expressed protein (DEP) data between the OA group and the LIPUS group, as well as Gene Ontology (GO) functional annotation and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment data."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "biofluid",
+    "We collected rat abdominal aortic blood in a vacuum blood collection tube through a syringe, left it at room temperature for 30\u201360\u00a0min and then centrifuged at 2500\u00a0g for 15\u00a0min at 4 \u00b0 C."
+  ],
+  "sample_source": [
+    "patient serum",
+    "Then transfer the upper layer of light-yellow serum to an EP tube, add a volume of protease inhibitor corresponding to the serum volume, mix, and store quickly at -80\u00a0\u00b0C."
+  ],
+  "sex": [
+    "male",
+    "Eighteen male adult Sprague-Dawley rats were purchased from the Southern Medical University Experimental Animal Management Center (Guangzhou, China)."
+  ],
+  "species": [
+    "Rattus norvegicus",
+    "Eighteen male adult Sprague-Dawley rats were purchased from the Southern Medical University Experimental Animal Management Center (Guangzhou, China)."
+  ],
+  "strain": [
+    "Sprague-Dawley",
+    "Eighteen male adult Sprague-Dawley rats were purchased from the Southern Medical University Experimental Animal Management Center (Guangzhou, China)."
+  ],
+  "tissue": [
+    "blood",
+    "We collected rat abdominal aortic blood in a vacuum blood collection tube through a syringe, left it at room temperature for 30\u201360\u00a0min and then centrifuged at 2500\u00a0g for 15\u00a0min at 4 \u00b0 C."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "age": [
+    "<70 or \u226570 years",
+    "Age groups were classified as <70 or \u226570 years."
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "PC3, DU145",
+    "When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "cell_type": [
+    "epithelial cell",
+    "inferred: PC3 and DU145 are prostate cancer cell lines"
+  ],
+  "developmental_stage": [
+    "adult",
+    "inferred: Age groups were classified as <70 or \u226570 years."
+  ],
+  "disease_state": [
+    "prostate cancer",
+    "Here, we aimed to investigate the expression of nSMases 1 and 2 in prostate cancer (PCa) tissue and their role in EV composition and secretion for prostate cancer cell migration."
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: DU145 (ACC 261) and PC3 cells (ACC 465) (DSMZ, Braunschweig, Germany) were cultured under standard conditions."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: DU145 (ACC 261) and PC3 cells (ACC 465) (DSMZ, Braunschweig, Germany) were cultured under standard conditions."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "species": [
+    "Homo sapiens",
+    "inferred: A total of 322,587 MS/MS spectra from the combined qualitative analyses were searched against the UniProtKB human reference proteome (revision 02-2017, 92,928 entries) augmented with a set of 52 known common laboratory contaminants to identify 1651 proteins at a false discovery rate (FDR) of 1%."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "prostate",
+    "Here, we aimed to investigate the expression of nSMases 1 and 2 in prostate cancer (PCa) tissue and their role in EV composition and secretion for prostate cancer cell migration."
+  ]
+}
