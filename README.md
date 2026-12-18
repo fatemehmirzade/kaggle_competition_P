@@ -17,6 +17,11 @@ In the per field setup, each run extracts only one or two annotation types inste
 - **Code and prompts:** [`per_field_extraction/Pipeline`](https://github.com/fatemehmirzade/kaggle_competition_P/tree/main/per_field_extraction/Pipeline)
 - **Outputs:** [`per_field_extraction/Outputs`](https://github.com/fatemehmirzade/kaggle_competition_P/tree/main/per_field_extraction/Outputs), organized by agent (`BiologicalAgent`, `ExperimentalDesignAgent`, `TechnicalAgent`) and `per_group`
 
+## LLM as a judge
+
+[`LLm_as_judge.py`](https://github.com/fatemehmirzade/kaggle_competition_P/blob/main/LLm_as_judge.py) is an evaluation step. If you provide the input text of the pipeline together with the SDRF files, the judge evaluates the extracted values. 
+
+
 ## Repository structure
 
 ```
@@ -28,4 +33,5 @@ Baseline/
 per_field_extraction/
   Pipeline/               #per field code and prompts
   Outputs/                #per field outputs
+LLm_as_judge.py           #judge for evaluating pipeline outputs
 ```
