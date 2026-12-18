@@ -1,0 +1,10 @@
+{
+  "material_type": [
+    "cell line",
+    "inferred: Human Umbilical Vein Endothelial Cells (HUVECs) were maintained in Gibco DMEM basic (1X) medium"
+  ],
+  "sample_source": [
+    "HUVEC cells",
+    "Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ]
+}

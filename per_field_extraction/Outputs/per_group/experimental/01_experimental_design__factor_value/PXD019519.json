@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: Cells were treated with either CBK77CLICK at 20\u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "factor_value": [
+    "CBK77 vs DMSO",
+    "inferred: Cells were treated with either CBK77CLICK at 20\u00bcmM or with DMSO 0.2% for 1.5 h."
+  ]
+}

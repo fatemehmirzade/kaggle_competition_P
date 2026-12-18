@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "The ion fragmentation mode was HCD, and the fragment ions were detected in Orbitrap."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Orbitrap Fusion Lumos",
+    "Nano-LC\u2013MS/MS analyses were performed on an EASY-nLC HPLC system (Thermo Fisher Scientific) coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Nano-LC\u2013MS/MS analyses were performed on an EASY-nLC HPLC system (Thermo Fisher Scientific) coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)."
+  ]
+}

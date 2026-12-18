@@ -1,0 +1,56 @@
+{
+  "species": [
+    "Homo sapiens"
+  ],
+  "strain": [
+    "unknown"
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "blood",
+    "inferred: MelJuSo cells"
+  ],
+  "cell_line": [
+    "MelJuSo",
+    "The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "cell_type": [
+    "melanoma cell",
+    "inferred: The human melanoma MelJuSo cells, human cervical cancer HeLa, and the human breast carcinoma MDA-MB-231 cells were maintained in DMEM."
+  ],
+  "disease_state": [
+    "unknown",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: The MS raw files were searched using Sequest HT and validated with Percolator with Proteome Discoverer 1.4 (Thermo Scientific) against human UniProt database (downloaded 2015-04-06) and filtered to a 1% FDR cutoff."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: Cells previously seeded into 10\u2009cm dishes were treated with either CBK77CLICK at 20\u2009\u00b5M or with DMSO 0.2% for 1.5\u2009h."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

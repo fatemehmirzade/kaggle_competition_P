@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected"
+  ],
+  "factor_value": [
+    "genotype",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected"
+  ]
+}

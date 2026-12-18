@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ]
+}

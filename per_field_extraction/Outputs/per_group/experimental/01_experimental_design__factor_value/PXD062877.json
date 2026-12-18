@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT"
+  ],
+  "factor_value": [
+    "Polg mutant vs WT",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT"
+  ]
+}

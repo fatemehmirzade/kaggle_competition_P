@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: 80\u2009\u00b5L of purified HSL... was incubated for 1\u2009h at room temperature with 40\u2009\u00b5L of ALDs... or with 40\u2009\u00b5L of the assay buffer without ALDs."
+  ],
+  "factor_value": [
+    "ALD binding",
+    "inferred: The deuterium incorporation ratios of the ALD-free HSL sample were subtracted from those of the ALD-bound sample to calculate the changes in deuterium incorporation ratios upon LD binding."
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: The HDX-MS experiment describes the use of purified proteins without mentioning multiple biological independent batches."
+  ],
+  "number_of_technical_replicates": [
+    "3",
+    "The exchange reaction was carried out for 0, 5, 30, and 600\u2009s (each time point was carried out in triplicate)."
+  ],
+  "technical_replicate": [
+    "3",
+    "inferred: The exchange reaction was carried out for 0, 5, 30, and 600\u2009s (each time point was carried out in triplicate)."
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "2",
+    "80\u2009\u00b5L of purified HSL (17.8\u2009\u00b5M in 25\u2009mM Tris-HCl pH 8.0, 150\u2009mM NaCl) was incubated for 1\u2009h at room temperature with 40\u2009\u00b5L of ALDs (OD600\u2009=\u200921.98) in an assay buffer (25\u2009mM HEPES pH7.4, 150\u2009mM NaCl) or with 40\u2009\u00b5L of the assay buffer without ALDs."
+  ],
+  "technology_type": [
+    "hydrogen-deuterium exchange mass spectrometry",
+    "Combining this with hydrogen-deuterium exchange mass spectrometry, biochemical and cellular assays, we identify residues 489-538, referred to as the \u201cH-motif\u201d, and the N-terminal 4-helix bundle of HSL as LD-binding motifs mediating direct interaction of HSL with LDs."
+  ]
+}

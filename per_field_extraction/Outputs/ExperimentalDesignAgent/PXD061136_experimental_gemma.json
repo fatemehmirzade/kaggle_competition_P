@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "unknown",
+    ""
+  ],
+  "factor_value": [
+    "unknown",
+    ""
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37 \u00b0C overnight to peptides."
+  ]
+}

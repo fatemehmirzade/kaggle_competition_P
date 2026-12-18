@@ -1,0 +1,10 @@
+{
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "blood",
+    "inferred: Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37 \u00b0C overnight to peptides."
+  ]
+}

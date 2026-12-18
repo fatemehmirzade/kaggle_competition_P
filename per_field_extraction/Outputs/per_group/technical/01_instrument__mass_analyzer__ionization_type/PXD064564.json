@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Orbitrap Astral mass spectrometer",
+    "An ultra-low-input single-cell proteomic workflow is optimized to yield maximum proteome coverage with high accuracy and precision on the Orbitrap Astral mass spectrometer."
+  ],
+  "ionization_type": [
+    "EASY-Spray",
+    "Both instruments were equipped with a FAIMS Pro interface (Thermo Scientific) and an EASY-Spray source."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "On the Orbitrap Astral mass spectrometer, MS1 spectra were recorded using the Orbitrap analyzer at a resolution of 240,000 from m/z 400 to 900 using an automated gate control (AGC) target of 500% and a maximum injection time of 100\u2009ms."
+  ]
+}

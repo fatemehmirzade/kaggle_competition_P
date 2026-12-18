@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: 11x GFP (IP negative control), 11x nsp3.1 (IP Wuhan reference strain control), 8x Omicron 21K..."
+  ],
+  "factor_value": [
+    "SARS-CoV-2 nsp3 variants",
+    "inferred: Using affinity purification\u2013mass spectrometry (AP-MS), we identify differential protein interactions in nsp3 caused by mutations found in variants identified between 2019 and 2024"
+  ],
+  "biological_replicate": [
+    "unknown",
+    "inferred: The text mentions 'IP sample replicates' for various nsp3 variants, but does not explicitly define the biological unit (e.g., cell passage or independent transfection)."
+  ],
+  "number_of_biological_replicates": [
+    "unknown",
+    "The text lists varying numbers of replicates per condition (e.g., 11x GFP, 8x Omicron 21K), rather than a single consistent number of biological replicates for the primary experiment."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation or pre-fractionation is described."
+  ],
+  "number_of_samples": [
+    "154",
+    "inferred: In total, 80 IP samples were distributed across the 5 mass spectrometry runs for nsp3.1... While 80 IPs were performed for nsp3.2, 6 were omitted because mutation P1228L was not found to relate to a variant mutation."
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Using affinity purification\u2013mass spectrometry (AP-MS), we identify differential protein interactions in nsp3 caused by mutations found in variants identified between 2019 and 2024: Alpha 20I, Beta 20H, Delta 21I, Delta 21J, Gamma 20J, Kappa 21B, Lambda 21G, Omicron 21K, and Omicron 21L."
+  ]
+}

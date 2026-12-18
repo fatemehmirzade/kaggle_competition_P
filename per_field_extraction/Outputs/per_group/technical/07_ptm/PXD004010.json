@@ -1,0 +1,6 @@
+{
+  "ptm": [
+    "oxidized Met (+15.9949 Da), Fixed modifications on the N termini and Lys (+229.1629 Da)",
+    "Common parameters include \u00b16 ppm for precursor ion mass tolerance, dynamic mass shift for oxidized Met (+15.9949 Da), and the consideration of a, b, and y ions. Fixed modifications on the N termini and Lys (+229.1629 Da) are also included for the TMT dataset."
+  ]
+}

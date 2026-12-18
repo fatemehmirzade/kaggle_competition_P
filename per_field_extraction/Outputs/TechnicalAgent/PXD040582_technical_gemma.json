@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "Q Exactive HF Hybrid Quadrupole-Orbitrap instrument",
+    "Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ],
+  "acquisition_method": [
+    "DDA",
+    "Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ],
+  "collision_energy": [
+    "28",
+    "Data-dependent MS2 scans were acquired at a resolution of 15,000, an AGC target of 1 \u00d7 105, a maximum IT of 42 ms, with a loop count of 20 (top 20 method), an isolation window of 1.2 m/z, and an normalized collision energy (NCE) of 28, and recorded as centroided."
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "Trypsinization",
+    "Trypsinization was performed on S-Trap columns (ProtiFi) according to the kit protocol."
+  ],
+  "labeling": [
+    "label-free",
+    "Label-free quantification methods of the peptides were designed and analyzed on Skyline."
+  ],
+  "reduction_concentration": [
+    "25 mM",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer [50 mM tris-HCl (pH 8.0), 100 mM NaCl, 0.5 mM EDTA, and 5% SDS], reduced with 25 mM tris(2-carboxyethyl)phosphine (TCEP), and alkylated with 50 mM chloroacetamide (CAM)."
+  ],
+  "reduction_reagent": [
+    "tris(2-carboxyethyl)phosphine (TCEP)",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer [50 mM tris-HCl (pH 8.0), 100 mM NaCl, 0.5 mM EDTA, and 5% SDS], reduced with 25 mM tris(2-carboxyethyl)phosphine (TCEP), and alkylated with 50 mM chloroacetamide (CAM)."
+  ],
+  "alkylation_concentration": [
+    "50 mM",
+    "alkylated with 50 mM chloroacetamide (CAM)."
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide",
+    "alkylated with 50 mM chloroacetamide (CAM)."
+  ],
+  "ptm": [
+    "oxidation on methionine; deamination on asparagine; phosphorylation on serine, threonine, and tyrosine; acetylation on lysine; and static carbamidomethylation on cysteine",
+    "Allowed modifications were oxidation on methionine; deamination on asparagine; phosphorylation on serine, threonine, and tyrosine; acetylation on lysine; and static carbamidomethylation on cysteine."
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "material_type": [
+    "cell line",
+    "inferred: When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: DU145 (ACC 261) and PC3 cells (ACC 465) (DSMZ, Braunschweig, Germany) were cultured under standard conditions."
+  ]
+}

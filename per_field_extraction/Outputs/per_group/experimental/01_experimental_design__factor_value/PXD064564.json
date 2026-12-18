@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: To find statistical differences between hPS cells and TE cells, a Student\u2019s t-test for two independent samples was performed"
+  ],
+  "factor_value": [
+    "TE-like vs hPS cells",
+    "inferred: Additionally, our workflow enables us to distinguish between in vitro analogs of two human blastocyst lineages: naive human pluripotent stem cells (epiblast) and trophectoderm-like cells."
+  ]
+}

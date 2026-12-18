@@ -1,0 +1,10 @@
+{
+  "species": [
+    "Homo sapiens",
+    "inferred: A total of 322,587 MS/MS spectra from the combined qualitative analyses were searched against the UniProtKB human reference proteome (revision 02-2017, 92,928 entries) augmented with a set of 52 known common laboratory contaminants to identify 1651 proteins at a false discovery rate (FDR) of 1%."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "unknown",
+    "The text describes mass spectrometry for protein identification after immunoprecipitation, but does not specify a comparative study design (e.g., treated vs control) for the MS experiment itself."
+  ],
+  "factor_value": [
+    "unknown",
+    "The mass spectrometry section describes the identification of proteins captured by antibodies (SRGN, NFKB1, Flag-Tag) but does not define a primary contrast or group variable for the MS analysis."
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ]
+}

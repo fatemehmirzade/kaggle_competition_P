@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: To find statistical differences between hPS cells and TE cells, a Student\u2019s t-test for two independent samples was performed"
+  ],
+  "factor_value": [
+    "TE-like vs hPS cells",
+    "inferred: Additionally, our workflow enables us to distinguish between in vitro analogs of two human blastocyst lineages: naive human pluripotent stem cells (epiblast) and trophectoderm-like cells."
+  ],
+  "biological_replicate": [
+    "unknown",
+    "inferred: The paper describes analysis of single cells from multiple cell lines (HeLa, A549, H460, hPS, TE-like cells) and a 'pseudobulk' dataset of six runs, but does not specify the number of independent biological donors or distinct biological replicates for the primary LC-MS/MS experiments."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: No specific number of biological replicates is mentioned for the primary proteomics experiments."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    ""
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: Cell lysis and protein digestion were performed at 50 \u00b0C and 85% relative humidity for 30 min before an additional 500 nl of 3 ng \u03bcl\u20131 trypsin was added."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ],
+  "collision_energy": [
+    "28",
+    "Data-dependent MS2 scans were acquired at a resolution of 15,000, an AGC target of 1 \u00d7 105, a maximum IT of 42 ms, with a loop count of 20 (top 20 method), an isolation window of 1.2 m/z, and an normalized collision energy (NCE) of 28, and recorded as centroided."
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ]
+}

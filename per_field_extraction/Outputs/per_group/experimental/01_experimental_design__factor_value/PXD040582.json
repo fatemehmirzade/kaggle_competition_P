@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: More than 30,000 live single cells were collected for each of the infected (GFP+/mCherry+), neighboring (GFP\u2212/mCherry+), and distal (GFP\u2212/mCherry\u2212) cell populations. For mock cell populations, WT MRC5 cells were seeded at the same time and at the same cell density as the coculture plates."
+  ],
+  "factor_value": [
+    "infected, neighboring, distal, and mock",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer"
+  ]
+}

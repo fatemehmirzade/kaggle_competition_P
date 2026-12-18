@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: 80\u2009\u00b5L of purified HSL... was incubated for 1\u2009h at room temperature with 40\u2009\u00b5L of ALDs... or with 40\u2009\u00b5L of the assay buffer without ALDs."
+  ],
+  "factor_value": [
+    "ALD binding",
+    "inferred: The deuterium incorporation ratios of the ALD-free HSL sample were subtracted from those of the ALD-bound sample to calculate the changes in deuterium incorporation ratios upon LD binding."
+  ]
+}

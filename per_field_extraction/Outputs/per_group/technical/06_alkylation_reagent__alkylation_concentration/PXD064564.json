@@ -1,0 +1,10 @@
+{
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    "inferred: Carbamidomethylation of cysteines as a static modification was removed for single-cell searches as no alkylation step was performed."
+  ]
+}

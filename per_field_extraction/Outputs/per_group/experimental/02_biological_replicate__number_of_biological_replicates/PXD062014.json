@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: The HDX-MS experiment describes the use of purified proteins without mentioning multiple biological independent batches."
+  ]
+}

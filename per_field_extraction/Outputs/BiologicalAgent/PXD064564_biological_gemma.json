@@ -1,0 +1,64 @@
+{
+  "species": [
+    ".Homo sapiens",
+    ".Saccharomyces cerevisiae"
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "cervix, lung, blood",
+    "inferred: Using a tailored library, we identify up to 7,400 protein groups from as little as 250\u2009pg of HeLa cell peptides at a throughput of 50 samples per day. Eventually, we apply our workflow to A549 cells, yielding a proteome coverage ranging from 1,801 to a maximum of >5,300 protein groups from a single cell depending on cell size and search strategy used, which allows for the study of dependencies between cell size and cell cycle phase. Additionally, our workflow enables us to distinguish between in vitro analogs of two human blastocyst lineages: naive human pluripotent stem cells (epiblast) and trophectoderm-like cells."
+  ],
+  "cell_line": [
+    ", "
+  ],
+  "cell_type": [
+    ", "
+  ],
+  "disease_state": [
+    "cervical adenocarcinoma",
+    "inferred: Using a tailored library, we identify up to 7,400 protein groups from as little as 250\u2009pg of HeLa cell peptides at a throughput of 50 samples per day."
+  ],
+  "material_type": [
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line"
+  ],
+  "sample_source": [
+    ".HeLa cell",
+    ".A549 cells",
+    ".H460 cells",
+    ".naive human pluripotent stem cells",
+    ".trophectoderm-like cells",
+    ".K562 cell"
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

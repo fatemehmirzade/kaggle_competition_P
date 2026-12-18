@@ -1,0 +1,10 @@
+{
+  "reduction_concentration": [
+    "10 mM",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC for 30 minutes in a ThermoMixer (500 rpm agitation)."
+  ],
+  "reduction_reagent": [
+    "dithiothreitol",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC for 30 minutes in a ThermoMixer (500 rpm agitation)."
+  ]
+}

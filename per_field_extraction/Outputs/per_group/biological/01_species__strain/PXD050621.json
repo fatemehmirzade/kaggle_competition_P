@@ -1,0 +1,10 @@
+{
+  "species": [
+    "Escherichia coli",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "strain": [
+    "AB1157",
+    "The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ]
+}

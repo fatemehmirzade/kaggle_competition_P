@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT"
+  ],
+  "factor_value": [
+    "Polg mutant vs WT",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT"
+  ],
+  "biological_replicate": [
+    "3",
+    "inferred: To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ],
+  "number_of_technical_replicates": [
+    "2",
+    "Each sample had two technical replicate runs consisting of an 8 \u03bcL injection of reconstituted sample."
+  ],
+  "technical_replicate": [
+    "2",
+    "Each sample had two technical replicate runs consisting of an 8 \u03bcL injection of reconstituted sample."
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "data independent acquisition mass spectrometry",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer coupled to the Vanquish Neo liquid chromatography system"
+  ]
+}

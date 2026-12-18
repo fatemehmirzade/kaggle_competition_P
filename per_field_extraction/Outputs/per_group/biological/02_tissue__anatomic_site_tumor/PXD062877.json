@@ -1,0 +1,10 @@
+{
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "bone marrow",
+    "inferred: Primary bone marrow-derived macrophages (BMDMs) were isolated from femurs of 6-12 month old WT, PolgD257A and 2-6 month old PolgR292C mice as described."
+  ]
+}

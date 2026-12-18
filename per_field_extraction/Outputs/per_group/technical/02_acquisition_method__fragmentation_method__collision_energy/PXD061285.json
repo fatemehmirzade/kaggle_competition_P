@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "up to 10 CID MS/MS fragment spectra/cycle (target value 2000)"
+  ]
+}

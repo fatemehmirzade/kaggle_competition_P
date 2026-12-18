@@ -1,0 +1,10 @@
+{
+  "number_of_fractions": [
+    "1",
+    "No fractionation or pre-fractionation is described."
+  ],
+  "number_of_samples": [
+    "154",
+    "inferred: In total, 80 IP samples were distributed across the 5 mass spectrometry runs for nsp3.1... While 80 IPs were performed for nsp3.2, 6 were omitted because mutation P1228L was not found to relate to a variant mutation."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Q Exactive HF Hybrid Quadrupole-Orbitrap instrument",
+    "Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ]
+}

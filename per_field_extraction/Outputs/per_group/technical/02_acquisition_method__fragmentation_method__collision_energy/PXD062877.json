@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DIA",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer coupled to the Vanquish Neo liquid chromatography system with an EASY-Spray column (PepMap Neo C18, 75 \u03bcm x 150 mm, #ES75150PN) in the Mass Spectrometry and Protein Chemistry Service at The Jackson Laboratory."
+  ],
+  "collision_energy": [
+    "25%",
+    "DIA method settings included a precursor mass range of 380-980 m/z, an isolation window of 2 m/z with no overlap, normalized HCD collision energy of 25%, detector type set to Astral with a scan range of 150-2000 m/z, RF lens at 60%, normalized AGC target of 500% with an absolute AGC value of 5e4, maximum injection time of 5 ms, and loop control set at 0.6 seconds."
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "DIA method settings included a precursor mass range of 380-980 m/z, an isolation window of 2 m/z with no overlap, normalized HCD collision energy of 25%, detector type set to Astral with a scan range of 150-2000 m/z, RF lens at 60%, normalized AGC target of 500% with an absolute AGC value of 5e4, maximum injection time of 5 ms, and loop control set at 0.6 seconds."
+  ]
+}

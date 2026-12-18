@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Q Exactive",
+    "After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "ionization_type": [
+    "electrosprayed",
+    "Bound peptides were eluted with an aqueous-organic gradient (from 0.5% acetic acid to 80% acetonitrile / 0.5% acetic acid) and directly electrosprayed (2.3\u2009kV, positive ion mode) into the mass spectrometer."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ]
+}

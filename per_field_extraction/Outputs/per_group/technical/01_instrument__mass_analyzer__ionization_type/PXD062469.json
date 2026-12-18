@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "TripleTOF 5600+",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ],
+  "ionization_type": [
+    "Nanospray III",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ],
+  "mass_analyzer": [
+    "hybrid triple-quadrupole\u2013TOF",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ]
+}

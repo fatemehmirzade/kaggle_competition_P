@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "case vs control",
+    "inferred: the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain"
+  ],
+  "factor_value": [
+    "Alzheimer's disease",
+    "inferred: the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain"
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: The text mentions 'fully tryptic restriction' and 'peptide-spectrum match filtering', which are characteristic of bottom-up proteomics."
+  ]
+}

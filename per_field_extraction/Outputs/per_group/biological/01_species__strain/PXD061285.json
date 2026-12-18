@@ -1,0 +1,10 @@
+{
+  "species": [
+    "Mus musculus",
+    "inferred: Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "strain": [
+    "C57BL/6\u200bN",
+    "Tmem9 and Tmem9b cDNAs were cloned by RT-PCR from total RNA isolated from C57BL/6\u200bN mouse kidney using TRIZOL (Invitrogen) and RNeasy columns (Qiagen)."
+  ]
+}

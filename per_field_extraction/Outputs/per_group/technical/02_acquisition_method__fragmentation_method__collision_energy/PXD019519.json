@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "data-dependent MS/MS",
+    "FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2009m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2009ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ],
+  "collision_energy": [
+    "30% normalized collision energy",
+    "FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2009m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2009ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ],
+  "fragmentation_method": [
+    "higher energy collision dissociation (HCD)",
+    "FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2009m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2009ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ]
+}

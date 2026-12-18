@@ -1,0 +1,10 @@
+{
+  "number_of_technical_replicates": [
+    "3",
+    "The exchange reaction was carried out for 0, 5, 30, and 600\u2009s (each time point was carried out in triplicate)."
+  ],
+  "technical_replicate": [
+    "3",
+    "inferred: The exchange reaction was carried out for 0, 5, 30, and 600\u2009s (each time point was carried out in triplicate)."
+  ]
+}

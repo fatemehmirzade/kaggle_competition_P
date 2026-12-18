@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "Q Exactive",
+    "After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "ionization_type": [
+    "electrosprayed",
+    "Bound peptides were eluted with an aqueous-organic gradient (from 0.5% acetic acid to 80% acetonitrile / 0.5% acetic acid) and directly electrosprayed (2.3\u2009kV, positive ion mode) into the mass spectrometer."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "up to 10 CID MS/MS fragment spectra/cycle (target value 2000)"
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "labeling": [
+    "label-free",
+    "Label-free quantification of proteins was done as described above; protein abundance was calculated as abundance norm values."
+  ],
+  "reduction_concentration": [
+    "100\u2009mM",
+    "eluted twice with non-reducing Laemmli buffer (100\u2009mM DTT added after elution)."
+  ],
+  "reduction_reagent": [
+    "DTT",
+    "eluted twice with non-reducing Laemmli buffer (100\u2009mM DTT added after elution)."
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "phosphorylation",
+    "For determination of phosphorylation sites, Mascot (Server 2.6.2, Matrix Science Ltd) and PEAKS 11 database search results from TMEM9, TMEM9B, and Venus-ClC3 AP-MS datasets were evaluated."
+  ],
+  "enrichment_method": [
+    "antibody",
+    "incubated with 10-20\u00b0\u00b0g of the following antibodies (immobilized on Protein A / Protein G magnetic beads (according to the manufacturer\u2019s instructions; Invitrogen): anti-GFP (Roche #11814460001, R&D Systems #AF4240), anti-TMEM9 \u201cT9AC2\u201d rb 1, anti-TMEM9 \u201cT9AC2\u201d rb 2, anti-TMEM9 \u201cT9AC2\u201d gp 1, anti-TMEM9 \u201cT9Act\u201d-rb 2, anti-TMEM9B (Proteintech #24331-1-AP), anti-TMEM9B \u201cT9BC2\u201d, anti-TMEM9B \u201cT9BC1\u201d, anti-TMEM9B \u201cT9BCt\u201d-gp2 and different mixtures from normal rabbit / mouse / goat IgG (Upstate and Santa Cruz) as negative controls."
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

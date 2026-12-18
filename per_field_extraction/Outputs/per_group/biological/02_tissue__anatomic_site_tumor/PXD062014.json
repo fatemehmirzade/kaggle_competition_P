@@ -1,0 +1,10 @@
+{
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "kidney",
+    "inferred: The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ]
+}

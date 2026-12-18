@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "case vs control",
+    "inferred: the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain"
+  ],
+  "factor_value": [
+    "Alzheimer's disease",
+    "inferred: the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain"
+  ]
+}

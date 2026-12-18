@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: Cells were treated with either CBK77CLICK at 20\u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "factor_value": [
+    "CBK77 vs DMSO",
+    "inferred: Cells were treated with either CBK77CLICK at 20\u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "biological_replicate": [
+    "unknown",
+    "The proteomics section describes the processing of bead-bound proteins but does not specify the number of biological replicates used for the LC-MS/MS analysis."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No biological replicates are described or implied in the proteomics/LC-MS/MS experimental section."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation or pre-fractionation is described."
+  ],
+  "number_of_samples": [
+    "2",
+    "inferred: Cells previously seeded into 10 cm dishes were treated with either CBK77CLICK at 20 \u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Through affinity-based proteomics, we found that CBK77 covalently interacts with ubiquitin."
+  ]
+}

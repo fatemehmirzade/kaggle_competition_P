@@ -1,0 +1,58 @@
+{
+  "species": [
+    "Homo sapiens",
+    "inferred: A total of 322,587 MS/MS spectra from the combined qualitative analyses were searched against the UniProtKB human reference proteome (revision 02-2017, 92,928 entries) augmented with a set of 52 known common laboratory contaminants to identify 1651 proteins at a false discovery rate (FDR) of 1%."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "prostate",
+    "inferred: Here, we aimed to investigate the expression of nSMases 1 and 2 in prostate cancer (PCa) tissue and their role in EV composition and secretion for prostate cancer cell migration."
+  ],
+  "cell_line": [
+    "PC3 and DU145",
+    "When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "cell_type": [
+    "prostate cancer cell",
+    "inferred: Here, we aimed to investigate the expression of nSMases 1 and 2 in prostate cancer (PCa) tissue and their role in EV composition and secretion for prostate cancer cell migration."
+  ],
+  "disease_state": [
+    "prostate cancer",
+    "inferred: Using proteomic analysis, we found that extracellular matrix proteins, such as SDC4 (Syndecan-4) and SRPX-2, were differentially secreted on EVs from GW4869-treated PC3 cells."
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: DU145 (ACC 261) and PC3 cells (ACC 465) (DSMZ, Braunschweig, Germany) were cultured under standard conditions."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

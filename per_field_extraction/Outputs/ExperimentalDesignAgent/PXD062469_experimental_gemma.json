@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "factor_value": [
+    "GW4869 vs control",
+    "inferred: Using proteomic analysis, we found that extracellular matrix proteins, such as SDC4 (Syndecan-4) and SRPX-2, were differentially secreted on EVs from GW4869-treated PC3 cells."
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "For each biological state, 3 \u00d7 3 replicates were acquired."
+  ],
+  "number_of_technical_replicates": [
+    "2",
+    "Two technical replicates per sample were analyzed to construct a spectral library."
+  ],
+  "technical_replicate": [
+    "2",
+    "Two technical replicates per sample were analyzed to construct a spectral library."
+  ],
+  "number_of_fractions": [
+    "1",
+    "If no fractionation or pre-fractionation is described \u2192 number_of_fractions = \"1\""
+  ],
+  "number_of_samples": [
+    "unknown",
+    "The text mentions '3 x 3 replicates' for each biological state in SWATH analysis but does not explicitly define the total number of distinct biological samples/states."
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "After washing, gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ]
+}

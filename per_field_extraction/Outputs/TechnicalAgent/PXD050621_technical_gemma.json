@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "unknown",
+    ""
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "unknown",
+    ""
+  ],
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "unknown",
+    ""
+  ],
+  "labeling": [
+    "label-free",
+    "The resulting supernatant was further examined for the HsdR abundance using label-free protein quantification, as described."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "species": [
+    "Homo sapiens",
+    "inferred: Here, we report the cryo-EM structure of human HSL at 3.4\u2009\u00c5."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "kidney",
+    "inferred: The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "cell_line": [
+    "Expi293F",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "cell_type": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "normal",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "sample_source": [
+    "Expi293F cells",
+    "The plasmid of Human HSL in the pCAGGS vector was transfected in Expi293F cells (Invitrogen)."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

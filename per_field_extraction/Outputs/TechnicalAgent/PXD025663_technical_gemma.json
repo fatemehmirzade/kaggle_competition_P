@@ -1,0 +1,59 @@
+{
+  "instrument": [
+    "Orbitrap Fusion Lumos",
+    "Nano-LC\u2013MS/MS analyses were performed on an EASY-nLC HPLC system (Thermo Fisher Scientific) coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Nano-LC\u2013MS/MS analyses were performed on an EASY-nLC HPLC system (Thermo Fisher Scientific) coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)."
+  ],
+  "acquisition_method": [
+    "data-dependent acquisition",
+    "For the CID method, the mass spectrometer method was operated in positive ion with a 3 s cycle time data-dependent acquisition method with advanced peak determination and Easy-IC (internal calibrant)."
+  ],
+  "collision_energy": [
+    "35%",
+    "CID MS2 scans were performed in the ion trap at rapid speed with a 1.6 m/z isolation window, 35% normalized CID collision energy, 2e3 AGC target, and 35 ms maximum IT."
+  ],
+  "fragmentation_method": [
+    "CID, EtHCD/HCD",
+    "Replicate injections were run with the same LC and source methods (CID mode and EtHCD/HCD mode)."
+  ],
+  "cleavage_agent": [
+    "Trypsin/Lys-C Mix",
+    "The sample was diluted with 100\u00a0mM Tris\u2013HCl to a final urea concentration of 2\u00a0M and digested overnight with 2\u00a0\u00b5g Trypsin/Lys-C Mix Mass Spectrometry (1:100 protease:substrate ratio, Promega Corporation)."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "reduction_concentration": [
+    "5 mM",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ],
+  "reduction_reagent": [
+    "Tris(2-carboxyethyl)phosphine hydrochloride (TCEP)",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ],
+  "alkylation_concentration": [
+    "10 mM",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ],
+  "ptm": [],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

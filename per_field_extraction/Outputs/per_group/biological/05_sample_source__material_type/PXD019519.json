@@ -1,0 +1,10 @@
+{
+  "material_type": [
+    "cell line",
+    "inferred: The MS raw files were searched using Sequest HT and validated with Percolator with Proteome Discoverer 1.4 (Thermo Scientific) against human UniProt database (downloaded 2015-04-06) and filtered to a 1% FDR cutoff."
+  ],
+  "sample_source": [
+    "cell culture",
+    "inferred: Cells previously seeded into 10\u2009cm dishes were treated with either CBK77CLICK at 20\u2009\u00b5M or with DMSO 0.2% for 1.5\u2009h."
+  ]
+}

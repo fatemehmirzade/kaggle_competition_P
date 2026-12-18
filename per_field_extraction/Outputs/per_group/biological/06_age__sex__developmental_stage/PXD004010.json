@@ -1,0 +1,14 @@
+{
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "adult",
+    "inferred: The first dataset was collected from human Alzheimer\u2019s disease postmortem brain, including label-free high resolution MS raw data (1.7 million MS/MS scans) and RNA-seq data (50 million reads; Table S1 in Supporting Information)."
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ]
+}

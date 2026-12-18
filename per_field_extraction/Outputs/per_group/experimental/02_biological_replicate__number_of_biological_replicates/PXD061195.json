@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    "inferred: The text mentions 'IP sample replicates' for various nsp3 variants, but does not explicitly define the biological unit (e.g., cell passage or independent transfection)."
+  ],
+  "number_of_biological_replicates": [
+    "unknown",
+    "The text lists varying numbers of replicates per condition (e.g., 11x GFP, 8x Omicron 21K), rather than a single consistent number of biological replicates for the primary experiment."
+  ]
+}

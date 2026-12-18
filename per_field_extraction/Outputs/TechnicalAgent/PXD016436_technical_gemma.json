@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "LTQ-Orbitrap XL",
+    "Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ],
+  "ionization_type": [
+    "electrospray",
+    "Between the pre-concentration and analytical column, an electrospray potential of 3.5 kV was applied directly to the eluent a stainless steel needle fitted into the waste line of the micro cross."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ],
+  "acquisition_method": [
+    "data-dependent",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "after which 100 \u03bcL\u00a0ABC containing 0.5 \u03bcg trypsin was added."
+  ],
+  "labeling": [
+    "label-free",
+    "The intensity based absolute quantification (iBAQ) algorithm calculates the sum of all peptide intensities divided by the number of theoretically observable tryptic peptides."
+  ],
+  "reduction_concentration": [
+    "0.1 M",
+    "Native whey protein samples of 20 \u03bcL (with 116\u2013200 \u03bcg protein) were diluted in 180 \u03bcL SDT-lysis buffer (100 mM Tris/HCl pH 8.0\u00a0+\u00a04% SDS\u00a0+\u00a00.1 M dithiothreitol) to get an approximately 1 \u03bcg/\u03bcL protein solution."
+  ],
+  "reduction_reagent": [
+    "dithiothreitol",
+    "Native whey protein samples of 20 \u03bcL (with 116\u2013200 \u03bcg protein) were diluted in 180 \u03bcL SDT-lysis buffer (100 mM Tris/HCl pH 8.0\u00a0+\u00a04% SDS\u00a0+\u00a00.1 M dithiothreitol) to get an approximately 1 \u03bcg/\u03bcL protein solution."
+  ],
+  "alkylation_concentration": [
+    "0.05 M",
+    "Then, 20 \u03bcL (11.6\u201320 \u03bcg protein) of the sample in the SDT buffer was mixed with 180 \u03bcL 0.05 M IAA (Iodoacetamide)/UT (100 mM Tris/HCl pH 8.0 + 8 M urea) in a low binding Eppendorf tube."
+  ],
+  "alkylation_reagent": [
+    "Iodoacetamide",
+    "Then, 20 \u03bcL (11.6\u201320 \u03bcg protein) of the sample in the SDT buffer was mixed with 180 \u03bcL 0.05 M IAA (Iodoacetamide)/UT (100 mM Tris/HCl pH 8.0 + 8 M urea) in a low binding Eppendorf tube."
+  ],
+  "ptm": [
+    ", Carbamidomethylation of cysteines was set as a fixed modification",
+    ", Oxidation of methionine, N-terminal acetylation and de-amidation of asparagine or glutamine were set as variable modifications"
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

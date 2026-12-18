@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Exploris480",
+    "Online fractionation by liquid chromatography was carried out using an Ultimate 3000 nanoLC and analyzed using an Exploris480 mass spectrometer (Thermo)."
+  ],
+  "ionization_type": [
+    "ESI",
+    "ESI was performed from the tip of the microcapillary column using 2.2 kV for spray voltage, 275 \u00b0C for the ion transfer tube, and RF lens of 40%."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: analyzed using an Exploris480 mass spectrometer (Thermo)."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "AB SCIEX Zeno TOF 7600",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "QTOF",
+    "inferred: The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "acquisition_method": [
+    "IDA(MS)",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "antibody",
+    "Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

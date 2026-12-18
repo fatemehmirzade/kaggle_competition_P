@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "unknown",
+    ""
+  ],
+  "factor_value": [
+    "unknown",
+    ""
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    ""
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "label-free protein quantification",
+    "The resulting supernatant was further examined for the HsdR abundance using label-free protein quantification, as described."
+  ]
+}

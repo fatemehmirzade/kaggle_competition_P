@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "AB SCIEX Zeno TOF 7600",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "QTOF",
+    "inferred: The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "unknown",
+    ""
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "unknown",
+    ""
+  ],
+  "acquisition_method": [
+    "DIA",
+    "Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "unknown",
+    ""
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

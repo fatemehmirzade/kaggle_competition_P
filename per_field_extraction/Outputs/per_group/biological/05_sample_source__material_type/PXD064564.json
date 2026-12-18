@@ -1,0 +1,18 @@
+{
+  "material_type": [
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line",
+    ".cell line"
+  ],
+  "sample_source": [
+    ".HeLa cell",
+    ".A549 cells",
+    ".H460 cells",
+    ".naive human pluripotent stem cells",
+    ".trophectoderm-like cells",
+    ".K562 cell"
+  ]
+}

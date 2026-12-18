@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "inferred: Qualitative LC/MS/MS analysis was performed using a Top25 data-dependent acquisition method"
+  ],
+  "collision_energy": [
+    "manufacturer\u2019s default rolling collision energy settings",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ],
+  "fragmentation_method": [
+    "CID",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ]
+}

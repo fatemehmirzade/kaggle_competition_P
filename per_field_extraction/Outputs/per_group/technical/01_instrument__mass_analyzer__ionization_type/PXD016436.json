@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "LTQ-Orbitrap XL",
+    "Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ],
+  "ionization_type": [
+    "electrospray",
+    "Between the pre-concentration and analytical column, an electrospray potential of 3.5 kV was applied directly to the eluent a stainless steel needle fitted into the waste line of the micro cross."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ]
+}

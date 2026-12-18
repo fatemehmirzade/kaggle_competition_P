@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: More than 30,000 live single cells were collected for each of the infected (GFP+/mCherry+), neighboring (GFP\u2212/mCherry+), and distal (GFP\u2212/mCherry\u2212) cell populations. For mock cell populations, WT MRC5 cells were seeded at the same time and at the same cell density as the coculture plates."
+  ],
+  "factor_value": [
+    "infected, neighboring, distal, and mock",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer"
+  ],
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "Significance was determined by two-tailed Student\u2019s t test (n = 3 biological replicates) unless otherwise stated."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "no fractionation or pre-fractionation is described"
+  ],
+  "number_of_samples": [
+    "4",
+    "inferred: A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed"
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS) with a Q Exactive HF Hybrid Quadrupole-Orbitrap instrument (Thermo Fisher Scientific) using data-dependent acquisition (DDA) mode."
+  ]
+}

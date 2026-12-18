@@ -1,0 +1,10 @@
+{
+  "material_type": [
+    "cell line",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "sample_source": [
+    "E. coli culture",
+    "The relative amount of HsdR protein was determined in cell lysates via mass-spectrometry."
+  ]
+}

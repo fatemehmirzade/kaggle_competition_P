@@ -1,0 +1,10 @@
+{
+  "species": [
+    "Mus musculus",
+    "inferred: The RAW data files for each sample were searched against the UniProtKB Mus musculus (sp_tr_incl_isoforms TaxID=10090; v2024-05-01) protein database in Proteome Discoverer (version 3.1) using the CHIMERYS Ardia Server searching algorithm with the inderys 3.0 fragmentation prediction model."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ]
+}

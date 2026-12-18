@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "Orbitrap Astral",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer coupled to the Vanquish Neo liquid chromatography system with an EASY-Spray column (PepMap Neo C18, 75 \u2013\u00b7 150 mm, #ES75150PN) in the Mass Spectrometry and Protein Chemistry Service at The Jackson Laboratory."
+  ],
+  "ionization_type": [
+    "NSI",
+    "Orbitrap Astral settings included a static spray voltage using the NSI source at 2000 V in positive mode, an ion transfer tube temperature of 325oC, an expected peak width of 10 seconds, advanced peak determination, a default charge state of 2, EASY-IC lock mass correction, and RunStart mode."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ],
+  "acquisition_method": [
+    "DIA",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer coupled to the Vanquish Neo liquid chromatography system with an EASY-Spray column (PepMap Neo C18, 75 \u03bcm x 150 mm, #ES75150PN) in the Mass Spectrometry and Protein Chemistry Service at The Jackson Laboratory."
+  ],
+  "collision_energy": [
+    "25%",
+    "DIA method settings included a precursor mass range of 380-980 m/z, an isolation window of 2 m/z with no overlap, normalized HCD collision energy of 25%, detector type set to Astral with a scan range of 150-2000 m/z, RF lens at 60%, normalized AGC target of 500% with an absolute AGC value of 5e4, maximum injection time of 5 ms, and loop control set at 0.6 seconds."
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "DIA method settings included a precursor mass range of 380-980 m/z, an isolation window of 2 m/z with no overlap, normalized HCD collision energy of 25%, detector type set to Astral with a scan range of 150-2000 m/z, RF lens at 60%, normalized AGC target of 500% with an absolute AGC value of 5e4, maximum injection time of 5 ms, and loop control set at 0.6 seconds."
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "Sequence grade modified trypsin (Promega) was then add at a 1:40 ratio (trypsin:protein) to each sample for digestion at 37oC for 20 hours."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ],
+  "reduction_concentration": [
+    "10 mM",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC for 30 minutes in a ThermoMixer (500 rpm agitation)."
+  ],
+  "reduction_reagent": [
+    "dithiothreitol",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC for 30 minutes in a ThermoMixer (500 rpm agitation)."
+  ],
+  "alkylation_concentration": [
+    "15 mM",
+    "Samples were then cooled to room temperature and alkylated with 15 mM iodoacetamide for 20 minutes at 21oC in a ThermoMixer (500 rpm agitation)."
+  ],
+  "alkylation_reagent": [
+    "iodoacetamide",
+    "Samples were then cooled to room temperature and alkylated with 15 mM iodoacetamide for 20 minutes at 21oC in a ThermoMixer (500 rpm agitation)."
+  ],
+  "ptm": [
+    "dynamic oxidation of methionine modification (+15.995 Da)",
+    "a static carbamidomethlyl modification of cysteine (+57.021 Da)"
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

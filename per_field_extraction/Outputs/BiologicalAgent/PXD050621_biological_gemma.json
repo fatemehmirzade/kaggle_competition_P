@@ -1,0 +1,58 @@
+{
+  "species": [
+    "Escherichia coli",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "strain": [
+    "AB1157",
+    "The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "bacterium",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "disease_state": [
+    "normal",
+    ""
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: The majority of experiments were performed with E. coli AB1157 strain encoding EcoKI system on a chromosome."
+  ],
+  "sample_source": [
+    "E. coli culture",
+    "The relative amount of HsdR protein was determined in cell lysates via mass-spectrometry."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

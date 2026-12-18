@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "case vs control",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "factor_value": [
+    "PrP-CAA vs GSS vs AD",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "biological_replicate": [
+    "unknown",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications"
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No specific number of biological replicates for the mass spectrometry experiment is mentioned."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    "inferred: Replicate injections were run with the same LC and source methods (CID mode and EtHCD/HCD mode)."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation is described in the mass spectrometry sample preparation."
+  ],
+  "number_of_samples": [
+    "2",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications..."
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: The sample was reduced with 5\u00a0mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10\u00a0mM chloroacetamide (CAM). The sample was diluted with 100\u00a0mM Tris\u2013HCl to a final urea concentration of 2\u00a0M and digested overnight with 2\u00a0\u00b5g Trypsin/Lys-C Mix Mass Spectrometry (1:100 protease:substrate ratio, Promega Corporation)."
+  ]
+}

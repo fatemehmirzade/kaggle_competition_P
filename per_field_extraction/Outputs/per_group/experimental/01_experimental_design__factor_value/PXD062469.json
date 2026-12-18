@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered, while the number of EVs and the total protein content of released EVs were not significantly changed."
+  ],
+  "factor_value": [
+    "GW4869 vs control",
+    "inferred: Using proteomic analysis, we found that extracellular matrix proteins, such as SDC4 (Syndecan-4) and SRPX-2, were differentially secreted on EVs from GW4869-treated PC3 cells."
+  ]
+}

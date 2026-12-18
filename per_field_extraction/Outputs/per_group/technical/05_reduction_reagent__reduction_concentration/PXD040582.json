@@ -1,0 +1,10 @@
+{
+  "reduction_concentration": [
+    "25 mM",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer [50 mM tris-HCl (pH 8.0), 100 mM NaCl, 0.5 mM EDTA, and 5% SDS], reduced with 25 mM tris(2-carboxyethyl)phosphine (TCEP), and alkylated with 50 mM chloroacetamide (CAM)."
+  ],
+  "reduction_reagent": [
+    "tris(2-carboxyethyl)phosphine (TCEP)",
+    "A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed in 5% SDS buffer [50 mM tris-HCl (pH 8.0), 100 mM NaCl, 0.5 mM EDTA, and 5% SDS], reduced with 25 mM tris(2-carboxyethyl)phosphine (TCEP), and alkylated with 50 mM chloroacetamide (CAM)."
+  ]
+}

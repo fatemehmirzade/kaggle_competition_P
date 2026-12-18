@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "Significance was determined by two-tailed Student\u2019s t test (n = 3 biological replicates) unless otherwise stated."
+  ]
+}

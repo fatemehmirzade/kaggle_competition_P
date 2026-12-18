@@ -1,0 +1,6 @@
+{
+  "cleavage_agent": [
+    "tryptic",
+    "MS data were searched against a database combining mutations and splice junction peptides as well as UniProt human proteins (downloaded in February 2015) with fully tryptic restriction."
+  ]
+}

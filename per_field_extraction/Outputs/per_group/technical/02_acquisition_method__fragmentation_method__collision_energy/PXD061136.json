@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "IDA(MS)",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ]
+}

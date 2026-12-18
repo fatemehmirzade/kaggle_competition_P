@@ -1,0 +1,10 @@
+{
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    "inferred: Replicate injections were run with the same LC and source methods (CID mode and EtHCD/HCD mode)."
+  ]
+}

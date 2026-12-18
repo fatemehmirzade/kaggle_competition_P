@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "unknown",
+    ""
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "mass_analyzer": [
+    "unknown",
+    ""
+  ],
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "tryptic",
+    "MS data were searched against a database combining mutations and splice junction peptides as well as UniProt human proteins (downloaded in February 2015) with fully tryptic restriction."
+  ],
+  "labeling": [
+    "label-free, TMT",
+    "Then the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain, uncovering 496 new peptides of amino acid substitutions, alternative splicing, frame shift, and \u201cnon-coding gene\u201d translation. ... We also tested JUMPg to analyze a stable-isotope labeled dataset of multiple myeloma cells, revealing 991 sample-specific peptides that include protein sequences in the immunoglobulin light chain variable region."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "oxidized Met (+15.9949 Da), Fixed modifications on the N termini and Lys (+229.1629 Da)",
+    "Common parameters include \u00b16 ppm for precursor ion mass tolerance, dynamic mass shift for oxidized Met (+15.9949 Da), and the consideration of a, b, and y ions. Fixed modifications on the N termini and Lys (+229.1629 Da) are also included for the TMT dataset."
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

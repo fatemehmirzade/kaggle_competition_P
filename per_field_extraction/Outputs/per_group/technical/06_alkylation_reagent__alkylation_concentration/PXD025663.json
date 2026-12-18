@@ -1,0 +1,10 @@
+{
+  "alkylation_concentration": [
+    "10 mM",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM)."
+  ]
+}

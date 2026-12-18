@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "data-dependent acquisition",
+    "For the CID method, the mass spectrometer method was operated in positive ion with a 3 s cycle time data-dependent acquisition method with advanced peak determination and Easy-IC (internal calibrant)."
+  ],
+  "collision_energy": [
+    "35%",
+    "CID MS2 scans were performed in the ion trap at rapid speed with a 1.6 m/z isolation window, 35% normalized CID collision energy, 2e3 AGC target, and 35 ms maximum IT."
+  ],
+  "fragmentation_method": [
+    "CID, EtHCD/HCD",
+    "Replicate injections were run with the same LC and source methods (CID mode and EtHCD/HCD mode)."
+  ]
+}

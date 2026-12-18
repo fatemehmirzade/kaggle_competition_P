@@ -1,0 +1,38 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected"
+  ],
+  "factor_value": [
+    "genotype",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected"
+  ],
+  "biological_replicate": [
+    "2",
+    "inferred: Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "number_of_biological_replicates": [
+    "2",
+    "inferred: Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    "If no fractionation or pre-fractionation is described \u2192 number_of_fractions = \"1\""
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "For affinity purification, aliquots of 1-2\u2009mg membrane were solubilized... and incubated with 10-20\u2009\u00b5g of the following antibodies (immobilized on Protein A / Protein G magnetic beads... and analyzed with an Orbitrap Elite mass spectrometer."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "labeling": [
+    "label-free",
+    "inferred: The MS raw files were searched using Sequest HT and validated with Percolator with Proteome Discoverer 1.4 (Thermo Scientific) against human UniProt database"
+  ]
+}

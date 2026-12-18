@@ -1,0 +1,10 @@
+{
+  "reduction_concentration": [
+    "100\u2009mM",
+    "eluted twice with non-reducing Laemmli buffer (100\u2009mM DTT added after elution)."
+  ],
+  "reduction_reagent": [
+    "DTT",
+    "eluted twice with non-reducing Laemmli buffer (100\u2009mM DTT added after elution)."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DIA",
+    "For MS2 in DIA mode using the Astral analyzer, nonoverlapping isolation windows ranging from an m/z of 5 for 100 cells and 5- to 10-ng bulks to an m/z of 8 for 5-ng bulks to an m/z of 10 for 700-pg to 1-ng bulks and to an m/z of 20 for 1\u201340 cells, blanks and 50- to 500-pg bulks."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ]
+}

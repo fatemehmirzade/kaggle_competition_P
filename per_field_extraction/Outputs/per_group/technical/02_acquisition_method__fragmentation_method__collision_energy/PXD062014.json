@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V",
+    "The MSE method was used for peptide fragmentation and mapping (Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V)."
+  ],
+  "fragmentation_method": [
+    "MSE",
+    "The MSE method was used for peptide fragmentation and mapping (Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V)."
+  ]
+}

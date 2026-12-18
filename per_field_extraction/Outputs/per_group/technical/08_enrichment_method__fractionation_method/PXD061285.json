@@ -1,0 +1,10 @@
+{
+  "enrichment_method": [
+    "antibody",
+    "incubated with 10-20\u00b0\u00b0g of the following antibodies (immobilized on Protein A / Protein G magnetic beads (according to the manufacturer\u2019s instructions; Invitrogen): anti-GFP (Roche #11814460001, R&D Systems #AF4240), anti-TMEM9 \u201cT9AC2\u201d rb 1, anti-TMEM9 \u201cT9AC2\u201d rb 2, anti-TMEM9 \u201cT9AC2\u201d gp 1, anti-TMEM9 \u201cT9Act\u201d-rb 2, anti-TMEM9B (Proteintech #24331-1-AP), anti-TMEM9B \u201cT9BC2\u201d, anti-TMEM9B \u201cT9BC1\u201d, anti-TMEM9B \u201cT9BCt\u201d-gp2 and different mixtures from normal rabbit / mouse / goat IgG (Upstate and Santa Cruz) as negative controls."
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

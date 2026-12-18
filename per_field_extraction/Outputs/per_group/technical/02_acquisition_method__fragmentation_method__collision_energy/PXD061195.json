@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "inferred: MS2 spectra were gathered in a data-dependent mode using a monoisotopic peak selection: peptide, including charge state 2 to 7, TopSpeed method (3 s cycle time), isolation window 0.4 m/z, HCD fragmentation using a normalized collision energy of 32 (TMTpro), resolution 45k, AGC target of 200%, and dynamic exclusion (20 ppm window) for 60 s."
+  ],
+  "collision_energy": [
+    "normalized collision energy of 32",
+    "MS2 spectra were gathered in a data-dependent mode using a monoisotopic peak selection: peptide, including charge state 2 to 7, TopSpeed method (3 s cycle time), isolation window 0.4 m/z, HCD fragmentation using a normalized collision energy of 32 (TMTpro), resolution 45k, AGC target of 200%, and dynamic exclusion (20 ppm window) for 60 s."
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "MS2 spectra were gathered in a data-dependent mode using a monoisotopic peak selection: peptide, including charge state 2 to 7, TopSpeed method (3 s cycle time), isolation window 0.4 m/z, HCD fragmentation using a normalized collision energy of 32 (TMTpro), resolution 45k, AGC target of 200%, and dynamic exclusion (20 ppm window) for 60 s."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    "inferred: The paper describes analysis of single cells from multiple cell lines (HeLa, A549, H460, hPS, TE-like cells) and a 'pseudobulk' dataset of six runs, but does not specify the number of independent biological donors or distinct biological replicates for the primary LC-MS/MS experiments."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: No specific number of biological replicates is mentioned for the primary proteomics experiments."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "species": [
+    ".Homo sapiens",
+    ".Saccharomyces cerevisiae"
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ]
+}

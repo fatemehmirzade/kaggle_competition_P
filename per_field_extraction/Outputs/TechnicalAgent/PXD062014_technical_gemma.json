@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "Synapt XS",
+    "Mass spectra were acquired on a Synapt XS mass spectrometer (Waters) using an electrospray ionization source operated at 80\u2009\u00b0C and a spray voltage of 3.0\u2009kV."
+  ],
+  "ionization_type": [
+    "electrospray ionization",
+    "Mass spectra were acquired on a Synapt XS mass spectrometer (Waters) using an electrospray ionization source operated at 80\u2009\u00b0C and a spray voltage of 3.0\u2009kV."
+  ],
+  "mass_analyzer": [
+    "unknown",
+    ""
+  ],
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "collision_energy": [
+    "Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V",
+    "The MSE method was used for peptide fragmentation and mapping (Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V)."
+  ],
+  "fragmentation_method": [
+    "MSE",
+    "The MSE method was used for peptide fragmentation and mapping (Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V)."
+  ],
+  "cleavage_agent": [
+    "Pepsin",
+    "Then 65\u2009\u03bcL of each sample was rapidly injected into a M-class UPLC system with HDX manager (Waters) and run over an Enzymate BEH Pepsin column (Waters, 2.1\u2009\u00d7\u200930\u2009mm, 5\u2009\u03bcm) at 15\u2009\u00b0C with a flowrate of 100\u2009\u03bcL/min for 4\u2009min."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Mass spectra were acquired on a Synapt XS mass spectrometer (Waters) using an electrospray ionization source operated at 80\u2009\u00b0C and a spray voltage of 3.0\u2009kV."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

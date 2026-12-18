@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "For each biological state, 3 \u00d7 3 replicates were acquired."
+  ]
+}

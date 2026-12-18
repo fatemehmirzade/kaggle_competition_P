@@ -1,0 +1,9 @@
+{
+  "species": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "strain": [
+    "C57BL/6"
+  ]
+}

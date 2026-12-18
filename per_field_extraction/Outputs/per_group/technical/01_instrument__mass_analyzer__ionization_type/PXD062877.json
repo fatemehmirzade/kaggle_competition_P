@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Orbitrap Astral",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer coupled to the Vanquish Neo liquid chromatography system with an EASY-Spray column (PepMap Neo C18, 75 \u2013\u00b7 150 mm, #ES75150PN) in the Mass Spectrometry and Protein Chemistry Service at The Jackson Laboratory."
+  ],
+  "ionization_type": [
+    "NSI",
+    "Orbitrap Astral settings included a static spray voltage using the NSI source at 2000 V in positive mode, an ion transfer tube temperature of 325oC, an expected peak width of 10 seconds, advanced peak determination, a default charge state of 2, EASY-IC lock mass correction, and RunStart mode."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ]
+}

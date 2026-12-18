@@ -1,0 +1,10 @@
+{
+  "material_type": [
+    "biofluid",
+    "We collected rat abdominal aortic blood in a vacuum blood collection tube through a syringe, left it at room temperature for 30\u201360 min and then centrifuged at 2500 g for 15 min at 4 \u00b0 C."
+  ],
+  "sample_source": [
+    "rat serum",
+    "Then transfer the upper layer of light-yellow serum to an EP tube, add a volume of protease inhibitor corresponding to the serum volume, mix, and store quickly at -80 \u00b0C."
+  ]
+}

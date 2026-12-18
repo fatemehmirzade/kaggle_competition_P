@@ -1,0 +1,62 @@
+{
+  "instrument": [
+    "TripleTOF 5600+",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ],
+  "ionization_type": [
+    "Nanospray III",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ],
+  "mass_analyzer": [
+    "hybrid triple-quadrupole\u2013TOF",
+    "Protein digests were analyzed on a nanoflow chromatography system (Eksigent nanoLC425, Sciex, Framingham, MA, USA) hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex) equipped with a Nanospray III ion source (Ionspray Voltage 2400 V, Interface Heater Temperature 150 \u00b0C, Sheath Gas Setting 12) and controlled by Analyst TF 1.7.1 software build 1163 (all Sciex)."
+  ],
+  "acquisition_method": [
+    "DDA",
+    "inferred: Qualitative LC/MS/MS analysis was performed using a Top25 data-dependent acquisition method"
+  ],
+  "collision_energy": [
+    "manufacturer\u2019s default rolling collision energy settings",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ],
+  "fragmentation_method": [
+    "CID",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "After washing, gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: For quantitative SWATH analysis, MS/MS data were acquired using 65 variable-size windows across the 400\u20131050 m/z range."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "dithiothreitol (DTT)",
+    "After washing, gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "2-iodoacetamide",
+    "After washing, gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ]
+}

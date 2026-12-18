@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "unknown",
+    "The text describes mass spectrometry for protein identification after immunoprecipitation, but does not specify a comparative study design (e.g., treated vs control) for the MS experiment itself."
+  ],
+  "factor_value": [
+    "unknown",
+    "The mass spectrometry section describes the identification of proteins captured by antibodies (SRGN, NFKB1, Flag-Tag) but does not define a primary contrast or group variable for the MS analysis."
+  ]
+}

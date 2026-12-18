@@ -1,0 +1,14 @@
+{
+  "acquisition_method": [
+    "data-dependent",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ]
+}

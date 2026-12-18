@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "treated vs control",
+    "inferred: The resulting data included differentially expressed protein (DEP) data between the OA group and the LIPUS group"
+  ],
+  "factor_value": [
+    "OA vs LIPUS",
+    "inferred: The resulting data included differentially expressed protein (DEP) data between the OA group and the LIPUS group"
+  ]
+}

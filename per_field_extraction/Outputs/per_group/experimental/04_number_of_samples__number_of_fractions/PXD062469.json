@@ -1,0 +1,10 @@
+{
+  "number_of_fractions": [
+    "1",
+    "If no fractionation or pre-fractionation is described \u2192 number_of_fractions = \"1\""
+  ],
+  "number_of_samples": [
+    "unknown",
+    "The text mentions '3 x 3 replicates' for each biological state in SWATH analysis but does not explicitly define the total number of distinct biological samples/states."
+  ]
+}

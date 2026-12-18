@@ -1,0 +1,58 @@
+{
+  "species": [
+    "Homo sapiens",
+    "inferred: Human glioblastoma samples"
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "brain",
+    "inferred: Glioblastoma (GBM) is the most lethal primary brain tumor with intra-tumoral hierarchy of glioblastoma stem cells (GSCs)."
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "glioblastoma stem cells",
+    "GSCs transfected with the indicated constructs were collected and lysed in IP buffer (20\u2009mM Tris-HCl, 150\u2009mM NaCl 1% Triton X-100, 0.5% sodium deoxycholate, 1\u2009mM DTT) containing PMSF and cocktail protease inhibitor at 4\u2009\u00b0C for 30\u2009mins, and followed by centrifugation at 14,000\u2009g for 10\u2009min at 4\u2009\u00b0C."
+  ],
+  "disease_state": [
+    "glioblastoma",
+    "Glioblastoma (GBM) is the most lethal primary brain tumor with intra-tumoral hierarchy of glioblastoma stem cells (GSCs)."
+  ],
+  "material_type": [
+    "cell line",
+    "inferred: GSCs transfected with the indicated constructs were collected and lysed in IP buffer (20\u00a0mM Tris-HCl, 150\u00a0mM NaCl 1% Triton X-100, 0.5% sodium deoxycholate, 1\u00a0mM DTT) containing PMSF and cocktail protease inhibitor at 4\u00a0\u00b0C for 30\u00a0mins, and followed by centrifugation at 14,000\u2009g for 10\u00a0min at 4\u00a0\u00b0C."
+  ],
+  "sample_source": [
+    "glioblastoma stem cells",
+    "GSCs transfected with the indicated constructs were collected and lysed in IP buffer (20\u00a0mM Tris-HCl, 150\u00a0mM NaCl 1% Triton X-100, 0.5% sodium deoxycholate, 1\u00a0mM DTT) containing PMSF and cocktail protease inhibitor at 4\u00a0\u00b0C for 30\u00a0mins, and followed by centrifugation at 14,000\u2009g for 10\u00a0min at 4\u00a0\u00b0C."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

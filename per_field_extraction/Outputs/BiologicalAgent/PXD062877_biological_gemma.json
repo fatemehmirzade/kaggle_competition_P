@@ -1,0 +1,56 @@
+{
+  "species": [
+    "Mus musculus",
+    "inferred: The RAW data files for each sample were searched against the UniProtKB Mus musculus (sp_tr_incl_isoforms TaxID=10090; v2024-05-01) protein database in Proteome Discoverer (version 3.1) using the CHIMERYS Ardia Server searching algorithm with the inderys 3.0 fragmentation prediction model."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "bone marrow",
+    "inferred: Primary bone marrow-derived macrophages (BMDMs) were isolated from femurs of 6-12 month old WT, PolgD257A and 2-6 month old PolgR292C mice as described."
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "macrophage",
+    "inferred: the adherent cells were washed on the six-well culture plate with PBS (+calcium and magnesium) three times."
+  ],
+  "disease_state": [
+    "polymerase gamma (Polg)-related MtD",
+    "Here we employ in vitro and in vivo approaches to clarify the molecular and cellular basis for innate immune hyperactivity in models of polymerase gamma (Polg)-related MtD."
+  ],
+  "material_type": [
+    "cell line"
+  ],
+  "sample_source": [
+    "cell culture"
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

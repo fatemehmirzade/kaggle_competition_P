@@ -1,0 +1,6 @@
+{
+  "labeling": [
+    "label-free",
+    "The intensity based absolute quantification (iBAQ) algorithm calculates the sum of all peptide intensities divided by the number of theoretically observable tryptic peptides."
+  ]
+}

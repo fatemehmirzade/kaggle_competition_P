@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications"
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No specific number of biological replicates for the mass spectrometry experiment is mentioned."
+  ]
+}

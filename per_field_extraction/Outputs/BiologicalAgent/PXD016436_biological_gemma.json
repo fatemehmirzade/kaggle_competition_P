@@ -1,0 +1,58 @@
+{
+  "species": [
+    "Bos taurus",
+    "inferred: Bovine raw tank milk was collected from clinically healthy cows, which were all housed on the Wageningen University farm (Wageningen, Netherlands)."
+  ],
+  "strain": [
+    "unknown",
+    ""
+  ],
+  "anatomic_site_tumor": [
+    "unknown",
+    ""
+  ],
+  "tissue": [
+    "unknown",
+    ""
+  ],
+  "cell_line": [
+    "unknown",
+    ""
+  ],
+  "cell_type": [
+    "unknown",
+    ""
+  ],
+  "disease_state": [
+    "normal",
+    "Bovine raw tank milk was collected from clinically healthy cows, which were all housed on the Wageningen University farm (Wageningen, Netherlands)."
+  ],
+  "material_type": [
+    "biofluid",
+    "Bovine raw tank milk was collected from clinically healthy cows, which were all housed on the Wageningen University farm (Wageningen, Netherlands)."
+  ],
+  "sample_source": [
+    "healthy cows",
+    "Bovine raw tank milk was collected from clinically healthy cows, which were all housed on the Wageningen University farm (Wageningen, Netherlands)."
+  ],
+  "age": [
+    "unknown",
+    ""
+  ],
+  "developmental_stage": [
+    "unknown",
+    ""
+  ],
+  "sex": [
+    "unknown",
+    ""
+  ],
+  "BMI": [
+    "unknown",
+    ""
+  ],
+  "ethnicity": [
+    "unknown",
+    ""
+  ]
+}

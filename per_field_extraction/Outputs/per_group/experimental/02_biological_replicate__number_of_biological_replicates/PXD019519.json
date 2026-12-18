@@ -1,0 +1,10 @@
+{
+  "biological_replicate": [
+    "unknown",
+    "The proteomics section describes the processing of bead-bound proteins but does not specify the number of biological replicates used for the LC-MS/MS analysis."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No biological replicates are described or implied in the proteomics/LC-MS/MS experimental section."
+  ]
+}

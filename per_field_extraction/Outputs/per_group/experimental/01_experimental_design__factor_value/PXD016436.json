@@ -1,0 +1,10 @@
+{
+  "experimental_design": [
+    "dose response",
+    "inferred: quantify the changes in the protein profile of whey proteins after heating milk at either 65\u0000C, 70\u0000C, 75\u0000C, 80\u0000C, or 85\u0000C for 30 min."
+  ],
+  "factor_value": [
+    "heating temperature",
+    "inferred: 50 ml of the unheated skim milk samples was heated at 65\u0000C, 70\u0000C, 75\u0000C, 80\u0000C or 85\u0000C, in triplicate, for 30 min, in a water bath."
+  ]
+}

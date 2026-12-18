@@ -1,0 +1,14 @@
+{
+  "instrument": [
+    "Q-Exactive",
+    "LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer (Thermo Scientific)."
+  ],
+  "ionization_type": [
+    "ESI",
+    "inferred: LC-ESI-MS/MS"
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer (Thermo Scientific)."
+  ]
+}
