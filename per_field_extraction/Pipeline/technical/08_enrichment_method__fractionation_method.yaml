@@ -1,0 +1,69 @@
+datasets:
+  manuscripts:
+    type: file
+    path: "{{ input_path }}"
+
+default_model: "openrouter/google/gemma-4-31b-it"
+
+operations:
+  - name: extract_technical
+    type: map
+    prompt: |
+      You are a scientific metadata extraction agent specializing in mass spectrometry. Extract ONLY values EXPLICITLY stated in the text.
+
+      This paper may describe multiple experimental techniques. Extract ONLY from sections describing the proteomics or mass spectrometry experiment. Ignore all other experimental contexts.
+
+      FIELDS TO EXTRACT:
+      - enrichment_method: Enrichment technique (IMAC, TiO2, antibody, affinity)
+      - fractionation_method: Pre-MS fractionation approach (SCX, high-pH, bRP, gel). 2D-DIGE gel separation is NOT LC-MS fractionation.
+
+      For EACH field output a 2-element list: [extracted_value, evidence_sentence].
+      - Copy values EXACTLY as written in text
+      - If not explicitly stated → ["unknown", ""]
+      - VERBATIM values: the evidence sentence MUST contain the extracted value as a substring.
+      - INFERRED values (e.g., labeling inferred as label-free when no labels are mentioned):
+        prefix evidence with "inferred: " followed by a verbatim quote supporting the inference.
+        Example: ["label-free", "inferred: No isobaric labels were used in this study."]
+      - Complete ALL fields systematically.
+
+      TEXT:
+      DOCUMENT ID: {{ input.id }}
+      {{ input.text }}
+
+      Return a JSON object with ALL fields present.
+    output:
+      mode: structured_output
+      schema:
+        enrichment_method: "list[str]"
+        fractionation_method: "list[str]"
+    gleaning:
+      num_rounds: 2
+      # Only glean when a non-unknown field has empty evidence (fix missing evidence, not verify good extractions)
+      if: "any(isinstance(v, list) and len(v) == 2 and v[0] not in ('unknown', '') and v[1] == '' for v in output.values())"
+      validation_prompt: |
+        You just extracted technical mass spectrometry metadata. Review your extraction:
+        {{ output }}
+
+        CRITICAL RULE: Evidence MUST NEVER be empty ("") for a non-unknown value. If you are about to set evidence to "", STOP — use "inferred: <best supporting quote>" instead.
+
+        For EACH field with a non-unknown value, check against the paper text you saw:
+        1. Evidence starting with "inferred: ": is the quoted text a VERBATIM quote that reasonably supports the inferred value? (e.g., "inferred: no labels used" → labeling "label-free" ✓)
+        2. Evidence NOT starting with "inferred: ": does it contain the extracted value as a substring?
+           - For concentrations/energies: the exact number and unit must appear verbatim.
+           - If NO: add "inferred: " prefix to existing evidence. NEVER clear evidence to "".
+           - WRONG: ["trypsin", ""] ← NEVER do this.
+           - RIGHT: ["trypsin", "inferred: Samples were digested overnight with 1:100 trypsin."] ✓
+        3. For "unknown" values: evidence should be "".
+        4. Is evidence "" for any non-unknown field? Fix it using "inferred: <supporting sentence>".
+
+        List each failing field and the specific issue. If ALL fields pass, say "VALID".
+
+pipeline:
+  steps:
+    - name: technical_extraction
+      input: manuscripts
+      operations:
+        - extract_technical
+  output:
+    type: file
+    path: "{{ output_path }}"
