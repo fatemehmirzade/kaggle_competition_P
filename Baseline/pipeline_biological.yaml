@@ -3,12 +3,12 @@ datasets:
     type: file
     path: "{{ input_path }}"
 
-default_model: "openrouter/google/gemma-4-31b-it"  # DocETL uses litellm; openai-compat via base_url
+default_model: "openrouter/google/gemma-4-31b-it"  
 
 operations:
   - name: extract_biological
     type: map
-    # Jinja2 template — 'text' is the key our runner writes to each document
+
     prompt: |
       You are a scientific metadata extraction agent. Extract ONLY values EXPLICITLY stated in the text.
 
