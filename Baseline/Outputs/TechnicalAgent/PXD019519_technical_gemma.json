@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "inferred: FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2013m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2013ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ],
+  "alkylation_concentration": [
+    "5\u2013mM",
+    "samples were alkylated by incubation in the dark at RT in 5\u2013mM chloroacetamide for 10\u2013min."
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide",
+    "samples were alkylated by incubation in the dark at RT in 5\u2013mM chloroacetamide for 10\u2013min."
+  ],
+  "cleavage_agent": [
+    "Trypsin",
+    "Digestion was carried out by the addition of 0.4\u2013\u00b9g Trypsin (sequencing grade modified, Pierce) overnight at 37\u2013\u00b0C."
+  ],
+  "collision_energy": [
+    "30% normalized collision energy",
+    "FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2013m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2013ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ],
+  "enrichment_method": [
+    "streptavidin-beads pulldown",
+    "Subsequently, pellets were dissolved in 0.2% SDS in 25\u2013mM sodium bicarbonate by sonication and incubated under gentle mixing with 100\u2013\u00b9L of Dynabeads M-280 streptavidin (Thermo Fisher Scientific, 11206D) for 2\u2013h at 4\u2013\u00b0C."
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "FTMS master scans with 60,000 resolution (and mass range 300\u20131500\u2013m/z) were followed by data-dependent MS/MS (30,000 resolution) on the top 5\u2013ions using higher energy collision dissociation (HCD) at 30% normalized collision energy."
+  ],
+  "instrument": [
+    "Q-Exactive",
+    "LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer (Thermo Scientific)."
+  ],
+  "ionization_type": [
+    "ESI",
+    "LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer (Thermo Scientific)."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: The bead-bound proteins after streptavidin-beads pulldown were reduced in 1\u2013mM DTT at 37\u2013\u00b0C. Next, samples were alkylated by incubation in the dark at RT in 5\u2013mM chloroacetamide for 10\u2013min."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer (Thermo Scientific)."
+  ],
+  "ptm": [
+    "carbamidomethylation (C), oxidation (M)",
+    "The algorithm considered tryptic peptides with maximum two missed cleavages; carbamidomethylation (C) as fixed modifications; oxidation (M) as variable modifications."
+  ],
+  "reduction_concentration": [
+    "1\u2013mM",
+    "The bead-bound proteins after streptavidin-beads pulldown were reduced in 1\u2013mM DTT at 37\u2013\u00b0C."
+  ],
+  "reduction_reagent": [
+    "DTT",
+    "The bead-bound proteins after streptavidin-beads pulldown were reduced in 1\u2013mM DTT at 37\u2013\u00b0C."
+  ]
+}

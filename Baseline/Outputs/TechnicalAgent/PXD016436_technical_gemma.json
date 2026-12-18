@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ],
+  "alkylation_reagent": [
+    "IAA (Iodoacetamide)",
+    "Then, 20 \u03bcL (11.6\u201320 \u03bcg protein) of the sample in the SDT buffer was mixed with 180 \u03bcL 0.05 M IAA (Iodoacetamide)/UT (100 mM Tris/HCl pH 8.0 + 8 M urea) in a low binding Eppendorf tube."
+  ],
+  "alkylation_concentration": [
+    "0.05 M",
+    "Then, 20 \u03bcL (11.6\u201320 \u03bcg protein) of the sample in the SDT buffer was mixed with 180 \u03bcL 0.05 M IAA (Iodoacetamide)/UT (100 mM Tris/HCl pH 8.0 + 8 M urea) in a low binding Eppendorf tube."
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "after which 100 \u03bcL ABC containing 0.5 \u03bcg trypsin was added."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "CID-fragmented MSMS scans of the four most abundant doubly- and triply-charged peaks in the FTMS scan were recorded in data-dependent mode in the linear trap (MSMS threshold = 5.000)."
+  ],
+  "instrument": [
+    "LTQ-Orbitrap XL",
+    "Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ],
+  "ionization_type": [
+    "electrospray",
+    "Between the pre-concentration and analytical column, an electrospray potential of 3.5 kV was applied directly to the eluent a stainless steel needle fitted into the waste line of the micro cross."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: The intensity based absolute quantification (iBAQ) algorithm calculates the sum of all peptide intensities divided by the number of theoretically observable tryptic peptides."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "Full scan positive mode FTMS spectra between m/z 380 and 1400 were measured on an LTQ-Orbitrap XL (Thermo Electron, San Jose, CA, USA)."
+  ],
+  "ptm": [
+    "Carbamidomethylation of cysteines, Oxidation of methionine, N-terminal acetylation and de-amidation of asparagine or glutamine",
+    "Carbamidomethylation of cysteines was set as a fixed modification, and Oxidation of methionine, N-terminal acetylation and de-amidation of asparagine or glutamine were set as variable modifications."
+  ],
+  "reduction_reagent": [
+    "dithiothreitol",
+    "Native whey protein samples of 20 \u03bcL (with 116\u2013200 \u03bcg protein) were diluted in 180 \u03bcL SDT-lysis buffer (100 mM Tris/HCl pH 8.0 + 4% SDS + 0.1 M dithiothreitol) to get an approximately 1 \u03bcg/\u03bcL protein solution."
+  ],
+  "reduction_concentration": [
+    "0.1 M",
+    "Native whey protein samples of 20 \u03bcL (with 116\u2013200 \u03bcg protein) were diluted in 180 \u03bcL SDT-lysis buffer (100 mM Tris/HCl pH 8.0 + 4% SDS + 0.1 M dithiothreitol) to get an approximately 1 \u03bcg/\u03bcL protein solution."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "MS data were searched against a database combining mutations and splice junction peptides as well as UniProt human proteins (downloaded in February 2015) with fully tryptic restriction."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "instrument": [
+    "unknown",
+    ""
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "labeling": [
+    "TMT",
+    "The second dataset was obtained from a multiple myeloma cell line (ANBL6), including tandem mass tag (TMT, Thermo Fisher Scientific) labeled raw data (6.2 million MS/MS scans) and RNA-seq data (242 million reads)."
+  ],
+  "mass_analyzer": [
+    "unknown",
+    ""
+  ],
+  "ptm": [
+    "oxidized Met, carbamidomethylation",
+    "Common parameters include \u00b16 ppm for precursor ion mass tolerance, dynamic mass shift for oxidized Met (+15.9949 Da), and the consideration of a, b, and y ions. Fixed modifications on the N termini and Lys (+229.1629 Da) are also included for the TMT dataset."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ]
+}

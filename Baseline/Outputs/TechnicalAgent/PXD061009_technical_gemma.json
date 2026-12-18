@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "Trypsin",
+    "The parameters of Mascot are as follows: Enzyme: Trypsin."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "gel electrophoresis",
+    "The identification of protein gel strips was to separate the sample proteins by gel electrophoresis, then obtain the protein gel strips at different positions on the film, and extract the peptides after enzymatic digestion."
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "The ion fragmentation mode was HCD, and the fragment ions were detected in Orbitrap."
+  ],
+  "instrument": [
+    "Q-Exactive HF X",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ],
+  "ionization_type": [
+    "nanoESI",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: The ion fragmentation mode was HCD, and the fragment ions were detected in Orbitrap."
+  ],
+  "ptm": [
+    "Carbamidomethyl (C), Oxidation (M), Gln->pyro-Glu (N-term Q), Deamidated (NQ)",
+    "Fixed modifications: Carbamidomethyl (C). Variable modifications: Oxidation (M), Gln->pyro-Glu (N-term Q), Deamidated (NQ)."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ]
+}

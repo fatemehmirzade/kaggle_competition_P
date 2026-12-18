@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "data-dependent mode",
+    "MS2 spectra were gathered in a data-dependent mode using a monoisotopic peak selection"
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "iodoacetamide",
+    "Proteins were reduced using TCEP for 30 min and alkylated with iodoacetamide for 30 min"
+  ],
+  "cleavage_agent": [
+    "trypsin/Lys-C",
+    "before digesting with 0.5 \u03bcg trypsin/Lys-C (Thermo, Waltham, MA, USA) overnight at 37 \u00b0C with agitation"
+  ],
+  "collision_energy": [
+    "32",
+    "HCD fragmentation using a normalized collision energy of 32 (TMTpro)"
+  ],
+  "enrichment_method": [
+    "affinity purification",
+    "Using affinity purification\u2013mass spectrometry (AP-MS), we identify differential protein interactions"
+  ],
+  "fractionation_method": [
+    "MudPIT",
+    "MudPIT columns were prepared as described previously, in triphasic layers of 1.5 cm C18/SCX/C18 resins."
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "HCD fragmentation using a normalized collision energy of 32 (TMTpro)"
+  ],
+  "instrument": [
+    "Exploris480",
+    "analyzed using an Exploris480 mass spectrometer (Thermo)"
+  ],
+  "ionization_type": [
+    "ESI",
+    "ESI was performed from the tip of the microcapillary column"
+  ],
+  "labeling": [
+    "TMT",
+    "TMTpro 16plex (Thermo) was used to label digested peptides and quenched with ammonium bicarbonate."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: analyzed using an Exploris480 mass spectrometer (Thermo)"
+  ],
+  "ptm": [
+    "Met oxidation, protein N-terminal Met loss, protein N-terminal acetylation, TMTpro, carbamidomethylation",
+    "dynamic modifications of Met oxidation (+15.995 Da), protein N-terminal Met loss (\u2212131.040 Da), and protein N-terminal acetylation (+42.011 Da), static modifications of TMTpro (+304.207 Da) at Lys, and N-termini and Cys carbamidomethylation (+57.021 Da)."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "TCEP",
+    "Proteins were reduced using TCEP for 30 min"
+  ]
+}

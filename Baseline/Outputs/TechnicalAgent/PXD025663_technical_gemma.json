@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "the mass spectrometer method was operated in positive ion with a 3 s cycle time data-dependent acquisition method"
+  ],
+  "alkylation_concentration": [
+    "10 mM",
+    "alkylated with 10 mM chloroacetamide (CAM)"
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide (CAM)",
+    "alkylated with 10 mM chloroacetamide (CAM)"
+  ],
+  "cleavage_agent": [
+    "Trypsin/Lys-C Mix",
+    "digested overnight with 2 \u007f\u007f Trypsin/Lys-C Mix Mass Spectrometry"
+  ],
+  "collision_energy": [
+    "35%",
+    "35% normalized CID collision energy"
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "CID",
+    "Replicate injections were run with the same LC and source methods (CID mode and EtHCD/HCD mode)."
+  ],
+  "instrument": [
+    "Orbitrap Fusion Lumos",
+    "coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)"
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: No isobaric labels were used in this study."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "coupled to an Orbitrap Fusion Lumos mass spectrometer (Thermo Fisher Scientific)"
+  ],
+  "ptm": [
+    "unknown",
+    "Data were analyzed using PEAKS X + Studio, including all PTMs and mutations in SPIDER search."
+  ],
+  "reduction_concentration": [
+    "5 mM",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP)"
+  ],
+  "reduction_reagent": [
+    "Tris(2-carboxyethyl)phosphine hydrochloride (TCEP)",
+    "The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP)"
+  ]
+}

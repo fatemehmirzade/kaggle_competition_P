@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "pepsin",
+    "run over an Enzymate BEH Pepsin column (Waters, 2.1\u2009\u00d7\u200930\u2009mm, 5\u2009\u03bcm)"
+  ],
+  "collision_energy": [
+    "Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V",
+    "The MSE method was used for peptide fragmentation and mapping (Low trap collision energy of 4\u2009V and High ramp trap collision energy of 20\u201345\u2009V)."
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "MSE",
+    "The MSE method was used for peptide fragmentation and mapping"
+  ],
+  "instrument": [
+    "Synapt XS",
+    "Mass spectra were acquired on a Synapt XS mass spectrometer (Waters)"
+  ],
+  "ionization_type": [
+    "electrospray ionization",
+    "using an electrospray ionization source operated at 80\u2009\u00b0C and a spray voltage of 3.0\u2009kV."
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: No isobaric labels were used in this study."
+  ],
+  "mass_analyzer": [
+    "QTOF",
+    "inferred: Mass spectra were acquired on a Synapt XS mass spectrometer (Waters)"
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "inferred: Qualitative LC/MS/MS analysis was performed using a Top25 data-dependent acquisition method"
+  ],
+  "alkylation_reagent": [
+    "2-iodoacetamide",
+    "gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "collision_energy": [
+    "rolling collision energy settings",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "gel",
+    "Samples were run 1 cm into the gel for purification and stained with Coomassie Blue for visualization purposes."
+  ],
+  "fragmentation_method": [
+    "CID",
+    "MS/MS activation was achieved by CID using nitrogen as a collision gas and the manufacturer\u2019s default rolling collision energy settings."
+  ],
+  "instrument": [
+    "TripleTOF 5600+",
+    "hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex)"
+  ],
+  "ionization_type": [
+    "Nanospray",
+    "equipped with a Nanospray III ion source"
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: No isobaric labels were used in this study."
+  ],
+  "mass_analyzer": [
+    "QTOF",
+    "inferred: hyphenated to a hybrid triple-quadrupole\u2013TOF mass spectrometer (TripleTOF 5600+, Sciex)"
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "dithiothreitol (DTT)",
+    "gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ]
+}

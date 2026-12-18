@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "unknown",
+    ""
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "antibody",
+    "incubated with 10-20\u2009\u00b5g of the following antibodies (immobilized on Protein A / Protein G magnetic beads (according to the manufacturer\u2019s instructions; Invitrogen): anti-GFP (Roche #11814460001, R&D Systems #AF4240), anti-TMEM9 \u201cT9AC2\u201d rb 1, anti-TMEM9 \u201cT9AC2\u201d rb 2, anti-TMEM9 \u201cT9AC2\u201d gp 1, anti-TMEM9 \u201cT9Act\u201d-rb 2, anti-TMEM9B (Proteintech #24331-1-AP), anti-TMEM9B \u201cT9BC2\u201d, anti-TMEM9B \u201cT9BC1\u201d, anti-TMEM9B \u201cT9BCt\u201d-gp2"
+  ],
+  "fractionation_method": [
+    "gel",
+    "resolved on a hyperbolic 1-18% preparative native gel (BN-PAGE)."
+  ],
+  "fragmentation_method": [
+    "CID",
+    "up to 10 CID MS/MS fragment spectra/cycle (target value 2000)"
+  ],
+  "instrument": [
+    "Q Exactive",
+    "After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "ionization_type": [
+    "electrosprayed",
+    "Bound peptides were eluted with an aqueous-organic gradient (from 0.5% acetic acid to 80% acetonitrile / 0.5% acetic acid) and directly electrosprayed (2.3\u2009kV, positive ion mode) into the mass spectrometer."
+  ],
+  "labeling": [
+    "label-free",
+    "Label-free quantification of proteins was done as described above; protein abundance was calculated as abundance norm values."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "inferred: After in-gel tryptic digestion, samples were analyzed on a Q Exactive mass spectrometer coupled to an UltiMate 3000 RSLCnano HPLC system (Thermo Scientific, Germany)."
+  ],
+  "ptm": [
+    "phosphorylation",
+    "For determination of phosphorylation sites, Mascot (Server 2.6.2, Matrix Science Ltd) and PEAKS 11 database search results from TMEM9, TMEM9B, and Venus-ClC3 AP-MS datasets were evaluated."
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "DTT",
+    "eluted twice with non-reducing Laemmli buffer (100\u2009mM DTT added after elution)."
+  ]
+}

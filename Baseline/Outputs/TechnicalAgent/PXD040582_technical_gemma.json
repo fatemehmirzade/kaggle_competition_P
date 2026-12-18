@@ -1,0 +1,53 @@
+{
+  "acquisition_method": [
+    "DDA",
+    "PRM"
+  ],
+  "alkylation_concentration": [
+    "50 mM"
+  ],
+  "alkylation_reagent": [
+    "chloroacetamide (CAM)"
+  ],
+  "cleavage_agent": [
+    "Trypsin"
+  ],
+  "collision_energy": [
+    "28",
+    "27"
+  ],
+  "enrichment_method": [
+    "unknown"
+  ],
+  "fractionation_method": [
+    "unknown"
+  ],
+  "fragmentation_method": [
+    "unknown"
+  ],
+  "instrument": [
+    "Q Exactive HF Hybrid Quadrupole-Orbitrap"
+  ],
+  "ionization_type": [
+    "unknown"
+  ],
+  "labeling": [
+    "label-free"
+  ],
+  "mass_analyzer": [
+    "Orbitrap"
+  ],
+  "ptm": [
+    "oxidation on methionine",
+    "deamination on asparagine",
+    "phosphorylation on serine, threonine, and tyrosine",
+    "acetylation on lysine",
+    "static carbamidomethylation on cysteine"
+  ],
+  "reduction_concentration": [
+    "25 mM"
+  ],
+  "reduction_reagent": [
+    "tris(2-carboxyethyl)phosphine (TCEP)"
+  ]
+}

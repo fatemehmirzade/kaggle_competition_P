@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "IDA",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "alkylation_concentration": [
+    "unknown",
+    ""
+  ],
+  "alkylation_reagent": [
+    "unknown",
+    ""
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ],
+  "collision_energy": [
+    "unknown",
+    ""
+  ],
+  "enrichment_method": [
+    "antibody",
+    "Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells"
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "unknown",
+    ""
+  ],
+  "instrument": [
+    "AB SCIEX Zeno TOF 7600",
+    "The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "ionization_type": [
+    "unknown",
+    ""
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: No isobaric labels were used in this study."
+  ],
+  "mass_analyzer": [
+    "QTOF",
+    "inferred: The AB SCIEX Zeno TOF 7600 mass spectrometer and Waters MicroLC system were used for IDA(MS) analysis."
+  ],
+  "ptm": [
+    "unknown",
+    ""
+  ],
+  "reduction_concentration": [
+    "unknown",
+    ""
+  ],
+  "reduction_reagent": [
+    "unknown",
+    ""
+  ]
+}

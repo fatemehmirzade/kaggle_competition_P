@@ -1,0 +1,62 @@
+{
+  "acquisition_method": [
+    "DIA",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ],
+  "alkylation_concentration": [
+    "15 mM",
+    "alkalated with 15 mM iodoacetamide for 20 minutes at 21oC in a ThermoMixer (500 rpm agitation)"
+  ],
+  "alkylation_reagent": [
+    "iodoacetamide",
+    "alkalated with 15 mM iodoacetamide for 20 minutes at 21oC in a ThermoMixer (500 rpm agitation)"
+  ],
+  "cleavage_agent": [
+    "trypsin",
+    "Sequence grade modified trypsin (Promega) was then add at a 1:40 ratio (trypsin:protein) to each sample for digestion at 37oC for 20 hours."
+  ],
+  "collision_energy": [
+    "25%",
+    "normalized HCD collision energy of 25%"
+  ],
+  "enrichment_method": [
+    "unknown",
+    ""
+  ],
+  "fractionation_method": [
+    "unknown",
+    ""
+  ],
+  "fragmentation_method": [
+    "HCD",
+    "normalized HCD collision energy of 25%"
+  ],
+  "instrument": [
+    "Orbitrap Astral",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ],
+  "ionization_type": [
+    "NSI",
+    "Orbitrap Astral settings included a static spray voltage using the NSI source at 2000 V in positive mode"
+  ],
+  "labeling": [
+    "label-free",
+    "inferred: Total peptide amount was then utilized to normalize the ion signal in the samples."
+  ],
+  "mass_analyzer": [
+    "Orbitrap",
+    "Data independent acquisition mass spectrometry analysis (DIA-MS) was performed on a Thermo Orbitrap Astral mass spectrometer"
+  ],
+  "ptm": [
+    "oxidation of methionine",
+    "a dynamic oxidation of methionine modification (+15.995 Da)"
+  ],
+  "reduction_concentration": [
+    "10 mM",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC"
+  ],
+  "reduction_reagent": [
+    "dithiothreitol",
+    "Each sample was then reduced with 10 mM dithiothreitol (final concentration) for 30 minutes at 37oC"
+  ]
+}
