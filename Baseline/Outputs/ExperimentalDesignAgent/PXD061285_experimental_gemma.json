@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "2",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "experimental_design": [
+    "case vs control",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected and snap-frozen."
+  ],
+  "factor_value": [
+    "genotype",
+    "inferred: Mouse brains from different genotypes (WT, transgenic Venus-ClC-3, T9A\u2212/\u2212, and T9B\u2212/\u2212) were collected and snap-frozen."
+  ],
+  "number_of_biological_replicates": [
+    "2",
+    "Plasma membrane-enriched fractions were prepared from two freshly isolated mouse brains, solubilized and processed following the complexome-profiling procedure."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation mentioned for the primary meAP-MS experiment."
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Multi-epitope affinity purification mass spectrometry (meAP-MS)"
+  ]
+}

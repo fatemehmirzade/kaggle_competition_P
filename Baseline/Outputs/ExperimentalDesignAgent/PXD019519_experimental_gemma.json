@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: Cells were treated with either CBK77CLICK at 20 \u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "factor_value": [
+    "CBK77 vs DMSO",
+    "inferred: Cells were treated with either CBK77CLICK at 20 \u00bcmM or with DMSO 0.2% for 1.5 h."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No biological replicates are described or implied for the primary proteomics experiment."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation or pre-fractionation is described."
+  ],
+  "number_of_samples": [
+    "2",
+    "inferred: Two conditions were used: CBK77CLICK and DMSO."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "inferred: The bead-bound proteins after streptavidin-beads pulldown were reduced... LC-MS analysis was performed using a Dionex UltiMate 3000 RSLCnano System coupled to a Q-Exactive mass spectrometer."
+  ]
+}

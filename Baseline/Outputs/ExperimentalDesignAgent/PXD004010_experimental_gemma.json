@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "unknown",
+    ""
+  ],
+  "factor_value": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: No specific count of biological replicates is provided for the primary datasets described."
+  ],
+  "number_of_fractions": [
+    "1",
+    "inferred: No fractionation process is mentioned in the experimental procedures."
+  ],
+  "number_of_samples": [
+    "2",
+    "inferred: The paper describes the analysis of two datasets: one from Alzheimer's disease postmortem brain and one from a multiple myeloma cell line."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "label-free mass spectrometry",
+    "the JUMPg program is applied to process a label-free mass spectrometry dataset of Alzheimer\u2019s disease postmortem brain"
+  ]
+}

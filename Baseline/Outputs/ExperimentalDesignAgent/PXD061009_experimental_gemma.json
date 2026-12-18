@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "unknown",
+    "inferred: Captured proteins were washed with IP buffer three times before immunoblotting and mass spectrometry analysis."
+  ],
+  "factor_value": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    ""
+  ],
+  "number_of_fractions": [
+    "1",
+    ""
+  ],
+  "number_of_samples": [
+    "1",
+    "inferred: Captured proteins were washed with IP buffer three times before immunoblotting and mass spectrometry analysis."
+  ],
+  "number_of_technical_replicates": [
+    "1",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "The peptides separated by liquid phase chromatography were ionized by a nanoESI source and then passed to a tandem mass spectrometer Q-Exactive HF X (Thermo Fisher Scientific, San Jose, CA) for DDA (Data Dependent Acquisition) mode detection."
+  ]
+}

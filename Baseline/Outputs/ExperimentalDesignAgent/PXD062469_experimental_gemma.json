@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: For each biological state, 3 \u00d7 3 replicates were acquired."
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: When nSMase 2 was inhibited by GW4869 in PCa cells (PC3 and DU145), the EV secretome was significantly altered"
+  ],
+  "factor_value": [
+    "GW4869 treatment",
+    "inferred: extracellular matrix proteins, such as SDC4 (Syndecan-4) and SRPX-2, were differentially secreted on EVs from GW4869-treated PC3 cells."
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "For each biological state, 3 \u00d7 3 replicates were acquired."
+  ],
+  "number_of_fractions": [
+    "1",
+    "unknown"
+  ],
+  "number_of_samples": [
+    "unknown",
+    "unknown"
+  ],
+  "number_of_technical_replicates": [
+    "3",
+    "For each biological state, 3 \u00d7 3 replicates were acquired."
+  ],
+  "technical_replicate": [
+    "3",
+    "inferred: For each biological state, 3 \u00d7 3 replicates were acquired."
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: gel slices were reduced with dithiothreitol (DTT), alkylated with 2-iodoacetamide, and digested with trypsin overnight."
+  ]
+}

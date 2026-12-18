@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: Significance was determined by two-tailed Student\u2019s t test (n = 3 biological replicates) unless otherwise stated."
+  ],
+  "experimental_design": [
+    "case vs control",
+    "inferred: A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed"
+  ],
+  "factor_value": [
+    "infected vs neighboring vs distal vs mock",
+    "inferred: A total of 30,000 cells of the infected, neighboring, distal, and mock cell populations in each biological replicate were lysed"
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "Significance was determined by two-tailed Student\u2019s t test (n = 3 biological replicates) unless otherwise stated."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation is described."
+  ],
+  "number_of_samples": [
+    "12",
+    "inferred: 4 populations (infected, neighboring, distal, and mock) across 3 biological replicates."
+  ],
+  "number_of_technical_replicates": [
+    "1",
+    "No technical replicates described."
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: Trypsinization was performed on S-Trap columns (ProtiFi) according to the kit protocol. Peptides were analyzed by nano liquid chromatography coupled to tandem MS (LC-MS/MS)"
+  ]
+}

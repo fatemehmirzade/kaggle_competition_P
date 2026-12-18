@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "1",
+    "inferred: 80 \u00b5L of purified HSL... was incubated... with 40 \u00b5L of ALDs... or with 40 \u00b5L of the assay buffer without ALDs."
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: 80 \u00b5L of purified HSL... was incubated... with 40 \u00b5L of ALDs... or with 40 \u00b5L of the assay buffer without ALDs."
+  ],
+  "factor_value": [
+    "ALD-bound vs ALD-free",
+    "inferred: The deuterium incorporation ratios of the ALD-free HSL sample were subtracted from those of the ALD-bound sample to calculate the changes in deuterium incorporation ratios upon LD binding."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: 80 \u00b5L of purified HSL... was incubated... with 40 \u00b5L of ALDs... or with 40 \u00b5L of the assay buffer without ALDs."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation described for the HDX-MS experiment."
+  ],
+  "number_of_samples": [
+    "2",
+    "inferred: 80 \u00b5L of purified HSL... was incubated... with 40 \u00b5L of ALDs... or with 40 \u00b5L of the assay buffer without ALDs."
+  ],
+  "number_of_technical_replicates": [
+    "3",
+    "The exchange reaction was carried out for 0, 5, 30, and 600 s (each time point was carried out in triplicate)."
+  ],
+  "technical_replicate": [
+    "3",
+    "inferred: The exchange reaction was carried out for 0, 5, 30, and 600 s (each time point was carried out in triplicate)."
+  ],
+  "technology_type": [
+    "hydrogen-deuterium exchange mass spectrometry",
+    "Combining this with hydrogen-deuterium exchange mass spectrometry, biochemical and cellular assays, we identify residues 489-538, referred to as the \u201cH-motif\u201d"
+  ]
+}

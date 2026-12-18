@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT."
+  ],
+  "factor_value": [
+    "Polg mutant vs WT",
+    "inferred: determine statistically significant changes in gene expression in Polg mutant macrophages relative to WT."
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "inferred: To ensure rigor and reproducibility, experiments were repeated at least three times with multiple biological replicates."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation is described."
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "2",
+    "Each sample had two technical replicate runs consisting of an 8 \u03bcL injection of reconstituted sample."
+  ],
+  "technical_replicate": [
+    "2",
+    "Each sample had two technical replicate runs consisting of an 8 \u03bcL injection of reconstituted sample."
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: Sequence grade modified trypsin (Promega) was then add at a 1:40 ratio (trypsin:protein) to each sample for digestion at 37oC for 20 hours."
+  ]
+}

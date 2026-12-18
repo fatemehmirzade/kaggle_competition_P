@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: To find statistical differences between hPS cells and TE cells, a Student\u2019s t-test for two independent samples was performed"
+  ],
+  "factor_value": [
+    "naive hPS vs TE-like cells",
+    "inferred: Additionally, our workflow enables us to distinguish between in vitro analogs of two human blastocyst lineages: naive human pluripotent stem cells (epiblast) and trophectoderm-like cells."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "inferred: No specific number of biological replicates per group is mentioned for the primary single-cell comparison."
+  ],
+  "number_of_fractions": [
+    "1",
+    "inferred: No fractionation step is described; samples were directly injected from the 384-well plate."
+  ],
+  "number_of_samples": [
+    "unknown",
+    ""
+  ],
+  "number_of_technical_replicates": [
+    "1",
+    "inferred: No repeated measurements of the same biological material are described."
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: Cells were sorted into wells containing 1 \u00b5l of master mix... 3 ng \u00b5l\u20131 trypsin (Trypsin Gold, V5280, Promega)... For LC\u2013MS/MS analysis, samples were directly injected from the 384-well plate."
+  ]
+}

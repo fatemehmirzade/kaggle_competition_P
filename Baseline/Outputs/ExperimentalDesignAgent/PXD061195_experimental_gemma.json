@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    "The text lists the number of IP samples for various variants (e.g., '8x Omicron 21K'), but does not explicitly state if these are biological replicates from independent cell transfections or technical replicates of the same material."
+  ],
+  "technical_replicate": [
+    "unknown",
+    "No mention of repeated measurements of the same material is provided."
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: The study compares various nsp3 variants (treated) against the Wuhan reference strain and GFP (controls)."
+  ],
+  "factor_value": [
+    "nsp3 variants vs control",
+    "inferred: The researchers analyzed 'nsp3.1 and nsp3.2 variant interactomes' including 'GFP (IP negative control)' and 'nsp3.1 (IP Wuhan reference strain control)'."
+  ],
+  "number_of_fractions": [
+    "8",
+    "Sequential injections of 10 \u03bcL were carried out for 0, 10, 20, 40, 60, 80, and 100% buffer C... with a final injection of 90% buffer C and 10% buffer B"
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    "Not mentioned."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "The text provides sample counts for different groups but does not specify the number of biological replicates per group."
+  ],
+  "number_of_samples": [
+    "154",
+    "inferred: 80 IP samples for nsp3.1 and 74 IP samples for nsp3.2 (80 minus 6 omitted)."
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Using affinity purification\u2013mass spectrometry (AP-MS), we identify differential protein interactions in nsp3"
+  ]
+}

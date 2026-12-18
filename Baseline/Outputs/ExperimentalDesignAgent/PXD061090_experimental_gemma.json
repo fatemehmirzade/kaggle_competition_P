@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "3",
+    "inferred: Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ],
+  "experimental_design": [
+    "treated vs control",
+    "inferred: The resulting data included differentially expressed protein (DEP) data between the OA group and the LIPUS group"
+  ],
+  "factor_value": [
+    "OA vs LIPUS",
+    "inferred: The resulting data included differentially expressed protein (DEP) data between the OA group and the LIPUS group"
+  ],
+  "number_of_biological_replicates": [
+    "3",
+    "Three samples were selected from each group for analysis by (data-independent acquisition, DIA) DIA proteomics at Beip Biotech."
+  ],
+  "number_of_fractions": [
+    "1",
+    ""
+  ],
+  "number_of_samples": [
+    "6",
+    "inferred: Three samples were selected from each group for analysis... between the OA group and the LIPUS group"
+  ],
+  "number_of_technical_replicates": [
+    "1",
+    ""
+  ],
+  "technical_replicate": [
+    "1",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: DIA proteomics at Beip Biotech"
+  ]
+}

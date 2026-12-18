@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "unknown",
+    ""
+  ],
+  "factor_value": [
+    "unknown",
+    ""
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No biological replicates are described or implied for the LC-MS/MS experiment."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation is described for the LC-MS/MS experiment."
+  ],
+  "number_of_samples": [
+    "1",
+    "The text describes a single protein immune-precipitation for protein identification: 'Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells'."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "affinity purification coupled with mass spectrometry proteomics",
+    "Protein immune-precipitation was performed using GPAT4 antibody in the HUVEC cells and precipitated proteins were in-gel digested by adding 1% trypsin and incubating at 37\u2009\u00b0C overnight to peptides."
+  ]
+}

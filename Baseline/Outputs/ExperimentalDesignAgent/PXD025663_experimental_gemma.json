@@ -1,0 +1,38 @@
+{
+  "biological_replicate": [
+    "unknown",
+    ""
+  ],
+  "experimental_design": [
+    "case vs control",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "factor_value": [
+    "PrP-CAA vs GSS vs AD",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "number_of_biological_replicates": [
+    "1",
+    "No biological replicates are explicitly described for the mass spectrometry experiment."
+  ],
+  "number_of_fractions": [
+    "1",
+    "No fractionation or pre-fractionation is described for the mass spectrometry samples."
+  ],
+  "number_of_samples": [
+    "3",
+    "inferred: Mass spectrometry analyses of Tau filaments extracted from PrP-CAA (Q160X) and GSS (F198S) brains show the presence of post-translational modifications that are comparable to those seen in Tau aggregates from AD."
+  ],
+  "number_of_technical_replicates": [
+    "unknown",
+    ""
+  ],
+  "technical_replicate": [
+    "unknown",
+    ""
+  ],
+  "technology_type": [
+    "bottom-up proteomics",
+    "inferred: The sample was reduced with 5 mM Tris(2-carboxyethyl)phosphine hydrochloride (TCEP) and alkylated with 10 mM chloroacetamide (CAM). . . and digested overnight with 2 \u00b5g Trypsin/Lys-C Mix Mass Spectrometry"
+  ]
+}
